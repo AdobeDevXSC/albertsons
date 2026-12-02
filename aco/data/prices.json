@@ -1,0 +1,102 @@
+[
+  {
+    "sku": "970671532",
+    "priceBookId": "main",
+    "regular": 6.99
+  },
+  {
+    "sku": "971102733",
+    "priceBookId": "main",
+    "regular": 15.99
+  },
+  {
+    "sku": "970479721",
+    "priceBookId": "main",
+    "regular": 11.99
+  },
+  {
+    "sku": "136100019",
+    "priceBookId": "main",
+    "regular": 5.49,
+    "discounts": [
+      {
+        "code": "sale",
+        "price": 4.99
+      }
+    ]
+  },
+  {
+    "sku": "970950968",
+    "priceBookId": "main",
+    "regular": 3.99
+  },
+  {
+    "sku": "960539334",
+    "priceBookId": "main",
+    "regular": 19.99
+  },
+  {
+    "sku": "136450044",
+    "priceBookId": "main",
+    "regular": 4.99
+  },
+  {
+    "sku": "971076024",
+    "priceBookId": "main",
+    "regular": 5.99
+  },
+  {
+    "sku": "960145093",
+    "priceBookId": "main",
+    "regular": 4.99
+  },
+  {
+    "sku": "970008426",
+    "priceBookId": "main",
+    "regular": 4.99,
+    "discounts": [
+      {
+        "code": "sale",
+        "price": 4.49
+      }
+    ]
+  },
+  {
+    "sku": "960161754",
+    "priceBookId": "main",
+    "regular": 1.49,
+    "discounts": [
+      {
+        "code": "sale",
+        "price": 1.25
+      }
+    ]
+  },
+  {
+    "sku": "971044943",
+    "priceBookId": "main",
+    "regular": 6.99,
+    "discounts": [
+      {
+        "code": "sale",
+        "price": 5.99
+      }
+    ]
+  },
+  {
+    "sku": "960258398",
+    "priceBookId": "main",
+    "regular": 2.49
+  },
+  {
+    "sku": "119031885",
+    "priceBookId": "main",
+    "regular": 4.49,
+    "discounts": [
+      {
+        "code": "sale",
+        "price": 3.0
+      }
+    ]
+  }
+]

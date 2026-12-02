@@ -1,0 +1,1589 @@
+[
+  {
+    "sku": "970671532",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Lucerne Eggnog Holiday Half Gallon - 64 Fl. Oz.",
+    "slug": "lucerne-eggnog-holiday-half-gallon-64-fl-oz",
+    "status": "ENABLED",
+    "description": "<p>Limited edition holiday eggnog from Lucerne, Albertsons' oldest dairy brand. Ultra-pasteurized and homogenized, with natural and artificial flavors, made with milk from cows not treated with rBST. Non-alcoholic.</p>",
+    "shortDescription": "Limited edition holiday eggnog from Lucerne. Ultra-pasteurized, made with milk from cows not treated with rBST.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/970671532?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Lucerne Eggnog Holiday Half Gallon - 64 Fl. Oz.",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Lucerne Eggnog Holiday Half Gallon - 64 Fl. Oz. | Albertsons",
+      "description": "Limited edition holiday eggnog from Lucerne. Ultra-pasteurized, made with milk from cows not treated with rBST.",
+      "keywords": [
+        "eggnog",
+        "holiday",
+        "lucerne",
+        "dairy",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Lucerne"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Eggnog"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Limited Edition"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "64 fl oz (half gallon)"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Artificial Sweetener Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "970671532"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/eggnog"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "971102733",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Overjoyed House Gingerbread Kit - 1 Each",
+    "slug": "overjoyed-house-gingerbread-kit-1-each",
+    "status": "ENABLED",
+    "description": "<p>Limited edition gingerbread house kit that includes pre-baked gingerbread cookies, assorted candy and easy-to-use icing with a tip. Ready to build, makes 1 house. Made in a peanut and tree nut free facility.</p>",
+    "shortDescription": "Limited edition gingerbread house kit with pre-baked cookies, candy and icing. Makes 1 house.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/971102733?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Overjoyed House Gingerbread Kit - 1 Each",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Overjoyed House Gingerbread Kit - 1 Each | Albertsons",
+      "description": "Limited edition gingerbread house kit with pre-baked cookies, candy and icing. Makes 1 house.",
+      "keywords": [
+        "gingerbread",
+        "house",
+        "kit",
+        "holiday",
+        "overjoyed",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Overjoyed"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Bread & Bakery"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Candle & Decorating Kits"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Limited Edition"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "1 each"
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Canada"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "971102733"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "bread-bakery"
+      },
+      {
+        "path": "bread-bakery/custom-cakes-cupcakes"
+      },
+      {
+        "path": "bread-bakery/custom-cakes-cupcakes/candle-decorating-kits"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "970479721",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Overjoyed Classic Holiday Cookie Kit - 12 Each",
+    "slug": "overjoyed-classic-holiday-cookie-kit-12-each",
+    "status": "ENABLED",
+    "description": "<p>Limited edition decorating kit with 12 pre-baked gingerbread cookies in holiday shapes, pre-made icing writers (white, black, green and red), a festive candy pouch and a glitter sugar pouch. Made in a peanut and tree nut free facility.</p>",
+    "shortDescription": "Limited edition kit with 12 pre-baked holiday cookies, icing writers, candy and glitter sugar.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/970479721?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Overjoyed Classic Holiday Cookie Kit - 12 Each",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Overjoyed Classic Holiday Cookie Kit - 12 Each | Albertsons",
+      "description": "Limited edition kit with 12 pre-baked holiday cookies, icing writers, candy and glitter sugar.",
+      "keywords": [
+        "cookie",
+        "kit",
+        "holiday",
+        "decorating",
+        "overjoyed",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Overjoyed"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Bread & Bakery"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Cookies & Brownies"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Limited Edition"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "12 each"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Tree Nut Free",
+          "Peanut Free"
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Canada"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "970479721"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "bread-bakery"
+      },
+      {
+        "path": "bread-bakery/cookies-bakery-snacks"
+      },
+      {
+        "path": "bread-bakery/cookies-bakery-snacks/cookies-brownies"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "136100019",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Shamrock Farms Traditional Eggnog - 32 Fl. Oz.",
+    "slug": "shamrock-farms-traditional-eggnog-32-fl-oz",
+    "status": "ENABLED",
+    "description": "<p>Rich, creamy ultra-pasteurized eggnog made with cream and milk from local family farms and a custom blend of holiday spices. Shamrock Farms pledges not to treat its cows with the growth hormone rBST.</p>",
+    "shortDescription": "Rich, creamy ultra-pasteurized eggnog with a custom blend of warm holiday spices. rBST free pledge.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/136100019?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Shamrock Farms Traditional Eggnog - 32 Fl. Oz.",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Shamrock Farms Traditional Eggnog - 32 Fl. Oz. | Albertsons",
+      "description": "Rich, creamy ultra-pasteurized eggnog with a custom blend of warm holiday spices. rBST free pledge.",
+      "keywords": [
+        "eggnog",
+        "holiday",
+        "shamrock farms",
+        "dairy",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Shamrock Farms"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Eggnog"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "32 fl oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Artificial Sweetener Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "136100019"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/eggnog"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "970950968",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Signature Select Shortbread Cranberry Orange Cookies 5.3 Ounce - 5.3 OZ",
+    "slug": "signature-select-shortbread-cranberry-orange-cookies-5-3-oz-5-3-oz",
+    "status": "ENABLED",
+    "description": "<p>Limited edition shortbread cookies with cranberry and orange from Signature SELECT. Made in Scotland.</p>",
+    "shortDescription": "Limited edition cranberry orange shortbread cookies, made in Scotland.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/970950968?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Signature Select Shortbread Cranberry Orange Cookies 5.3 Ounce - 5.3 OZ",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Signature Select Shortbread Cranberry Orange Cookies 5.3 Ounce - 5.3 OZ | Albertsons",
+      "description": "Limited edition cranberry orange shortbread cookies, made in Scotland.",
+      "keywords": [
+        "shortbread",
+        "cookies",
+        "cranberry",
+        "orange",
+        "signature select",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature SELECT"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Cookies, Snacks & Candy"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Cookies"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Limited Edition"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "5.3 oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "No Artificial Colors",
+          "No Artificial Preservatives",
+          "Artificial Sweetener Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Scotland"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "970950968"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "cookies-snacks-candy"
+      },
+      {
+        "path": "cookies-snacks-candy/cookies"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "960539334",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Overjoyed Pre-Built Gingerbread House Kit - 1 Each",
+    "slug": "overjoyed-pre-built-gingerbread-house-kit-1-each",
+    "status": "ENABLED",
+    "description": "<p>Limited edition pre-built gingerbread house kit that includes the pre-built house, white icing with a tip, green gummy trees, gumballs, mini jellies, festive light candies and festive quins. Makes 1 house. Made in a peanut and tree nut free facility.</p>",
+    "shortDescription": "Limited edition pre-built gingerbread house, ready to decorate with icing and candy.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/960539334?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Overjoyed Pre-Built Gingerbread House Kit - 1 Each",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Overjoyed Pre-Built Gingerbread House Kit - 1 Each | Albertsons",
+      "description": "Limited edition pre-built gingerbread house, ready to decorate with icing and candy.",
+      "keywords": [
+        "gingerbread",
+        "house",
+        "pre-built",
+        "kit",
+        "holiday",
+        "overjoyed",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Overjoyed"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Bread & Bakery"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Cookies & Brownies"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Limited Edition"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "1 each"
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Canada"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "960539334"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "bread-bakery"
+      },
+      {
+        "path": "bread-bakery/cookies-bakery-snacks"
+      },
+      {
+        "path": "bread-bakery/cookies-bakery-snacks/cookies-brownies"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "136450044",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Nestle Coffee mate Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz",
+    "slug": "nestle-coffee-mate-peppermint-mocha-liquid-coffee-creamer-32-fl-oz",
+    "status": "ENABLED",
+    "description": "<p>Peppermint mocha flavored non-dairy liquid coffee creamer for hot or iced coffee, with up to 63 servings. Cholesterol-free and gluten-free. Keep refrigerated and use within 14 days of opening.</p>",
+    "shortDescription": "Peppermint mocha flavored non-dairy liquid coffee creamer, up to 63 servings.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/136450044?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Nestle Coffee mate Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Nestle Coffee mate Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz | Albertsons",
+      "description": "Peppermint mocha flavored non-dairy liquid coffee creamer, up to 63 servings.",
+      "keywords": [
+        "creamer",
+        "peppermint mocha",
+        "coffee",
+        "nestle",
+        "coffee mate",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Nestle Coffee mate"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Coffee Creamer"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "32 fl oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Low Sodium",
+          "Artificial Sweetener Free",
+          "Gluten Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Keep refrigerated. Use within 14 days after opening."
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "136450044"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/coffee-creamer"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "971076024",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Chobani Coffee Creamer Peppermint Mocha 24 Fl Oz - 24 FZ",
+    "slug": "chobani-coffee-creamer-peppermint-mocha-24-fl-oz-24-fz",
+    "status": "ENABLED",
+    "description": "<p>Limited batch peppermint mocha coffee creamer made with farm-fresh cream, real milk, cane sugar and natural flavors. No artificial flavors, sweeteners or preservatives, and no carrageenan.</p>",
+    "shortDescription": "Limited batch peppermint mocha creamer made with real cream, milk, cane sugar and natural flavors.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/971076024?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Chobani Coffee Creamer Peppermint Mocha 24 Fl Oz - 24 FZ",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Chobani Coffee Creamer Peppermint Mocha 24 Fl Oz - 24 FZ | Albertsons",
+      "description": "Limited batch peppermint mocha creamer made with real cream, milk, cane sugar and natural flavors.",
+      "keywords": [
+        "creamer",
+        "peppermint mocha",
+        "coffee",
+        "chobani",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Chobani"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Coffee Creamer"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "24 fl oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Low Sodium",
+          "No Artificial Preservatives",
+          "Artificial Sweetener Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "971076024"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/coffee-creamer"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "960145093",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Nestle Coffee mate Zero Sugar Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz",
+    "slug": "nestle-coffee-mate-zero-sugar-peppermint-mocha-liquid-coffee-creamer-32-fl-oz",
+    "status": "ENABLED",
+    "description": "<p>Zero sugar peppermint mocha flavored non-dairy liquid coffee creamer for hot or iced coffee, with up to 63 servings. Cholesterol-free, zero sugar and gluten-free. Keep refrigerated and use within 14 days of opening.</p>",
+    "shortDescription": "Zero sugar peppermint mocha flavored non-dairy liquid coffee creamer, up to 63 servings.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/960145093?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Nestle Coffee mate Zero Sugar Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Nestle Coffee mate Zero Sugar Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz | Albertsons",
+      "description": "Zero sugar peppermint mocha flavored non-dairy liquid coffee creamer, up to 63 servings.",
+      "keywords": [
+        "creamer",
+        "zero sugar",
+        "peppermint mocha",
+        "coffee",
+        "nestle",
+        "coffee mate",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Nestle Coffee mate"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Coffee Creamer"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "32 fl oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Carb-Conscious",
+          "No Added Sugars",
+          "Diabetes Lifestyle",
+          "Low Sodium",
+          "Gluten Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Keep refrigerated. Use within 14 days after opening."
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "960145093"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/coffee-creamer"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "970008426",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Darigold Old Fashioned Cage Free Eggnog - 32 Fl. Oz.",
+    "slug": "darigold-old-fashioned-cage-free-eggnog-32-fl-oz",
+    "status": "ENABLED",
+    "description": "<p>Extra rich and creamy (7% milkfat) old fashioned eggnog with a custard flavor and hints of nutmeg, cinnamon and ginger. Cage free, gluten free, ultra-pasteurized, and made with milk from family farms that do not use rBST. Limited seasonal availability.</p>",
+    "shortDescription": "Extra rich and creamy old fashioned eggnog with custard flavor and hints of nutmeg, cinnamon and ginger.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/970008426?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Darigold Old Fashioned Cage Free Eggnog - 32 Fl. Oz.",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Darigold Old Fashioned Cage Free Eggnog - 32 Fl. Oz. | Albertsons",
+      "description": "Extra rich and creamy old fashioned eggnog with custard flavor and hints of nutmeg, cinnamon and ginger.",
+      "keywords": [
+        "eggnog",
+        "holiday",
+        "darigold",
+        "dairy",
+        "cage free",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Darigold"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Eggnog"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "32 fl oz (1 qt)"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Gluten Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "970008426"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/eggnog"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "960161754",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Signature SELECT Candy Peppermint Starlights - 9 Oz",
+    "slug": "signature-select-candy-peppermint-starlights-9-oz",
+    "status": "ENABLED",
+    "description": "<p>Naturally flavored peppermint starlight candies from Signature SELECT. Product of Mexico.</p>",
+    "shortDescription": "Naturally flavored peppermint starlight candies.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/960161754?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Signature SELECT Candy Peppermint Starlights - 9 Oz",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Signature SELECT Candy Peppermint Starlights - 9 Oz | Albertsons",
+      "description": "Naturally flavored peppermint starlight candies.",
+      "keywords": [
+        "candy",
+        "peppermint",
+        "starlights",
+        "signature select",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature SELECT"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Cookies, Snacks & Candy"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Candy"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "9 oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Artificial Sweetener Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Mexico"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "false"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "960161754"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "cookies-snacks-candy"
+      },
+      {
+        "path": "cookies-snacks-candy/candy"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "971044943",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Starbucks Creamer Peppermint Mocha 28 Floz - 28 FZ",
+    "slug": "starbucks-creamer-peppermint-mocha-28-floz-28-fz",
+    "status": "ENABLED",
+    "description": "<p>Peppermint mocha flavored dairy coffee creamer inspired by the Starbucks Peppermint Mocha Latte, with cool peppermint and rich chocolate flavors. Works in hot or iced coffee.</p>",
+    "shortDescription": "Peppermint mocha flavored coffee creamer inspired by the Starbucks Peppermint Mocha Latte.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/971044943?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Starbucks Creamer Peppermint Mocha 28 Floz - 28 FZ",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Starbucks Creamer Peppermint Mocha 28 Floz - 28 FZ | Albertsons",
+      "description": "Peppermint mocha flavored coffee creamer inspired by the Starbucks Peppermint Mocha Latte.",
+      "keywords": [
+        "creamer",
+        "peppermint mocha",
+        "coffee",
+        "starbucks",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Starbucks"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Coffee Creamer"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "28 fl oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Low Sodium",
+          "No Artificial Preservatives",
+          "Artificial Sweetener Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "971044943"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/coffee-creamer"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "960258398",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Rl Alberts Advent Calendar - 1.76 Z",
+    "slug": "rl-alberts-advent-calendar-1-76-z",
+    "status": "ENABLED",
+    "description": "<p>RL Alberts advent calendar, 1.76 oz. Part of the Christmas candy assortment.</p>",
+    "shortDescription": "RL Alberts advent calendar, 1.76 oz.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/960258398?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Rl Alberts Advent Calendar - 1.76 Z",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Rl Alberts Advent Calendar - 1.76 Z | Albertsons",
+      "description": "RL Alberts advent calendar, 1.76 oz.",
+      "keywords": [
+        "advent calendar",
+        "christmas",
+        "candy",
+        "rl alberts",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "RL Alberts"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Cookies, Snacks & Candy"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Christmas Candy"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Bestseller"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "1.76 oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "No Artificial Colors",
+          "No Artificial Preservatives",
+          "Artificial Sweetener Free",
+          "Gluten Free",
+          "Peanut Free",
+          "Tree Nut Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "false"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "960258398"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "cookies-snacks-candy"
+      },
+      {
+        "path": "cookies-snacks-candy/candy-seasonal"
+      },
+      {
+        "path": "cookies-snacks-candy/candy-seasonal/christmas-candy"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "119031885",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Celestial Seasonings Herbal Tea Bags Caffeine Free Peppermint 20 Count - 1.6 Oz",
+    "slug": "celestial-seasonings-herbal-tea-bags-caffeine-free-peppermint-20-ct-1-6-oz",
+    "status": "ENABLED",
+    "description": "<p>Caffeine-free herbal tea made from Oregon and Washington-grown peppermint, which is the only ingredient. 20 tea bags, gluten free and Non-GMO Project verified.</p>",
+    "shortDescription": "Caffeine-free peppermint herbal tea, 20 tea bags. Peppermint is the only ingredient.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/119031885?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Celestial Seasonings Herbal Tea Bags Caffeine Free Peppermint 20 Count - 1.6 Oz",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Celestial Seasonings Herbal Tea Bags Caffeine Free Peppermint 20 Count - 1.6 Oz | Albertsons",
+      "description": "Caffeine-free peppermint herbal tea, 20 tea bags. Peppermint is the only ingredient.",
+      "keywords": [
+        "tea",
+        "peppermint",
+        "herbal",
+        "caffeine free",
+        "celestial seasonings",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Celestial Seasonings"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Beverages"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Tea Bags"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "20 ct (1.6 oz)"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "No Artificial Colors",
+          "No Artificial Preservatives",
+          "Artificial Sweetener Free",
+          "Keto Friendly",
+          "Gluten Free",
+          "Vegan",
+          "Paleo Friendly",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Peppermint"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "119031885"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "beverages"
+      },
+      {
+        "path": "beverages/tea"
+      },
+      {
+        "path": "beverages/tea/tea-bags"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  }
+]

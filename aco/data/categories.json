@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Dairy, Eggs & Cheese",
+    "slug": "dairy-eggs-cheese",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Dairy, Eggs & Cheese - Milk & Cream",
+    "slug": "dairy-eggs-cheese/milk-cream",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Dairy, Eggs & Cheese - Milk & Cream - Eggnog",
+    "slug": "dairy-eggs-cheese/milk-cream/eggnog",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Dairy, Eggs & Cheese - Milk & Cream - Coffee Creamer",
+    "slug": "dairy-eggs-cheese/milk-cream/coffee-creamer",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Bread & Bakery",
+    "slug": "bread-bakery",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Bread & Bakery - Custom Cakes & Cupcakes",
+    "slug": "bread-bakery/custom-cakes-cupcakes",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Bread & Bakery - Custom Cakes & Cupcakes - Candle & Decorating Kits",
+    "slug": "bread-bakery/custom-cakes-cupcakes/candle-decorating-kits",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Bread & Bakery - Cookies & Bakery Snacks",
+    "slug": "bread-bakery/cookies-bakery-snacks",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Bread & Bakery - Cookies & Bakery Snacks - Cookies & Brownies",
+    "slug": "bread-bakery/cookies-bakery-snacks/cookies-brownies",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Cookies, Snacks & Candy",
+    "slug": "cookies-snacks-candy",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Cookies, Snacks & Candy - Cookies",
+    "slug": "cookies-snacks-candy/cookies",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Cookies, Snacks & Candy - Candy",
+    "slug": "cookies-snacks-candy/candy",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Cookies, Snacks & Candy - Candy - Seasonal",
+    "slug": "cookies-snacks-candy/candy-seasonal",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Cookies, Snacks & Candy - Candy - Seasonal - Christmas Candy",
+    "slug": "cookies-snacks-candy/candy-seasonal/christmas-candy",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Beverages",
+    "slug": "beverages",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Beverages - Tea",
+    "slug": "beverages/tea",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Beverages - Tea - Tea Bags",
+    "slug": "beverages/tea/tea-bags",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Seasonal Flavors",
+    "slug": "seasonal-flavors",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  }
+]
