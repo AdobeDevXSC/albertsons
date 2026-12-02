@@ -612,6 +612,10 @@ export default async function decorate(block) {
     }
     initLanguage(tools, eventRoot);
     hydrateTranslateFromCookie();
+    // Commerce mini-cart and account panels; a failure here must not break the header
+    import('./commerce-nav.js')
+      .then(({ default: initCommerceNav }) => initCommerceNav(tools, eventRoot))
+      .catch((e) => console.error('Commerce header tools failed to load', e));
   }
 
   nav.querySelectorAll('.nav-drop-mega').forEach((li) => li.megaSync?.());

@@ -144,7 +144,7 @@ Commerce is merged additively from [aem-boilerplate-commerce](https://github.com
 - `blocks/commerce-*`, `product-details`, `product-list-page`, `product-recommendations`: drop-in blocks. `enrichment`, `targeted-block`, `widget`: supporting blocks.
 - `styles/commerce.css`: drop-in design tokens (type tokens are in `px` because this site keeps the default root font size).
 - `head.html` holds the `@dropins/*` import map. `scripts/scripts.js` calls `initializeCommerce`, `loadCommerceEager` and `loadCommerceLazy`; a failure there is logged and the page still renders.
-- The site header and footer are unchanged, so there is no mini-cart or sign-in in the nav yet.
+- The header gets a Commerce account (sign-in) panel and mini-cart through `blocks/header/commerce-nav.js`. The mini-cart panel loads the authored `/mini-cart` fragment (or `mini-cart` page metadata) and falls back to a default `commerce-mini-cart` block. The existing demo `Login` link in the header is separate and unchanged.
 - Update drop-ins by bumping versions in `package.json`, then `npm install` (re-vendors `scripts/__dropins__/`).
 
 ## Environments
