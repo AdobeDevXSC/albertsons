@@ -1,0 +1,1476 @@
+[
+  {
+    "sku": "honeycrisp-apples",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Honeycrisp Apples",
+    "slug": "honeycrisp-apples",
+    "status": "ENABLED",
+    "description": "<p>Honeycrisp apples are known for an explosively crisp bite and balanced sweet-tart flavor. Great for snacking, slicing into salads, or baking.</p>",
+    "shortDescription": "Crisp, juicy, sweet-tart apples. Sold by the pound.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Honeycrisp Apples | Albertsons",
+      "description": "Crisp, juicy, sweet-tart apples. Sold by the pound.",
+      "keywords": [
+        "apple",
+        "fruit",
+        "honeycrisp",
+        "deal of the week",
+        "deal",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature Farms"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Produce"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Fruit"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Deal of the Week"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "per lb"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Vegan",
+          "Gluten Free"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Apples"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Refrigerate for best freshness."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "USA"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "95"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save $1.00/lb"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "produce"
+      },
+      {
+        "path": "produce/fruit"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/deals-of-the-week"
+      }
+    ]
+  },
+  {
+    "sku": "organic-bananas",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Organic Bananas",
+    "slug": "organic-bananas",
+    "status": "ENABLED",
+    "description": "<p>Organic bananas with a naturally sweet flavor. A portable, potassium-rich snack, ideal for smoothies and baking.</p>",
+    "shortDescription": "Fair-trade organic bananas, sold by the pound.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Organic Bananas | Albertsons",
+      "description": "Fair-trade organic bananas, sold by the pound.",
+      "keywords": [
+        "banana",
+        "organic",
+        "fruit",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "O Organics"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Produce"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Fruit"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "per lb"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Vegan",
+          "Gluten Free",
+          "Organic"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Organic bananas"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Store at room temperature."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Ecuador"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "105"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "false"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "produce"
+      },
+      {
+        "path": "produce/fruit"
+      }
+    ]
+  },
+  {
+    "sku": "organic-baby-spinach",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Organic Baby Spinach",
+    "slug": "organic-baby-spinach",
+    "status": "ENABLED",
+    "description": "<p>Pre-washed organic baby spinach, ready for salads, smoothies, or a quick saute.</p>",
+    "shortDescription": "Pre-washed tender baby spinach leaves.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Organic Baby Spinach | Albertsons",
+      "description": "Pre-washed tender baby spinach leaves.",
+      "keywords": [
+        "spinach",
+        "salad",
+        "greens",
+        "organic",
+        "deal of the week",
+        "deal",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "O Organics"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Produce"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Vegetables"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Deal of the Week"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "5 oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Vegan",
+          "Gluten Free",
+          "Organic"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Organic baby spinach"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Keep refrigerated."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "USA"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "20"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save $1.50"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "produce"
+      },
+      {
+        "path": "produce/vegetables"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/deals-of-the-week"
+      }
+    ]
+  },
+  {
+    "sku": "roma-tomatoes",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Roma Tomatoes",
+    "slug": "roma-tomatoes",
+    "status": "ENABLED",
+    "description": "<p>Roma tomatoes have thick flesh and few seeds, making them ideal for sauces, roasting, and fresh salsas.</p>",
+    "shortDescription": "Meaty Roma tomatoes, ideal for sauces and salads.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Roma Tomatoes | Albertsons",
+      "description": "Meaty Roma tomatoes, ideal for sauces and salads.",
+      "keywords": [
+        "tomato",
+        "roma",
+        "vegetable",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature Farms"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Produce"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Vegetables"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "per lb"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Vegan",
+          "Gluten Free"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Roma tomatoes"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Store at room temperature until ripe."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Mexico"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "22"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "false"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "produce"
+      },
+      {
+        "path": "produce/vegetables"
+      }
+    ]
+  },
+  {
+    "sku": "whole-milk-gallon",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Whole Milk",
+    "slug": "whole-milk-gallon",
+    "status": "ENABLED",
+    "description": "<p>Fresh whole milk fortified with vitamin D. Creamy and full-flavored for drinking, cereal, and cooking.</p>",
+    "shortDescription": "Vitamin D whole milk, one gallon.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Whole Milk | Albertsons",
+      "description": "Vitamin D whole milk, one gallon.",
+      "keywords": [
+        "milk",
+        "whole milk",
+        "dairy",
+        "deal of the week",
+        "deal",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Lucerne"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy & Eggs"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Milk"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Deal of the Week"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "1 gal"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Gluten Free"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Grade A whole milk, vitamin D3"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Keep refrigerated at 40F or below."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "USA"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "150"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save $0.80"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs"
+      },
+      {
+        "path": "dairy-eggs/milk"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/deals-of-the-week"
+      }
+    ]
+  },
+  {
+    "sku": "large-grade-a-eggs-dozen",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Large Grade A Eggs",
+    "slug": "large-grade-a-eggs-dozen",
+    "status": "ENABLED",
+    "description": "<p>Large Grade A white eggs, a versatile staple for breakfast, baking, and everything in between.</p>",
+    "shortDescription": "One dozen large Grade A eggs.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Large Grade A Eggs | Albertsons",
+      "description": "One dozen large Grade A eggs.",
+      "keywords": [
+        "eggs",
+        "dozen",
+        "breakfast",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Lucerne"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy & Eggs"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Eggs"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "12 ct"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Gluten Free"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Eggs"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Keep refrigerated at 40F or below."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "USA"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "70"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "false"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs"
+      },
+      {
+        "path": "dairy-eggs/eggs"
+      }
+    ]
+  },
+  {
+    "sku": "atlantic-salmon-fillet",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Atlantic Salmon Fillet",
+    "slug": "atlantic-salmon-fillet",
+    "status": "ENABLED",
+    "description": "<p>Fresh Atlantic salmon fillet, rich in omega-3 fatty acids. Bake, grill, or pan-sear for an easy weeknight dinner.</p>",
+    "shortDescription": "Fresh skin-on Atlantic salmon fillet, sold by the pound.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Atlantic Salmon Fillet | Albertsons",
+      "description": "Fresh skin-on Atlantic salmon fillet, sold by the pound.",
+      "keywords": [
+        "salmon",
+        "fish",
+        "seafood",
+        "pescatarian",
+        "deal of the week",
+        "deal",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Open Nature"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Meat & Seafood"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Seafood"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Deal of the Week"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "per lb"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Gluten Free",
+          "Pescatarian"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Atlantic salmon"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Keep refrigerated; cook within 2 days."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Chile"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "208"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save $3.00/lb"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "meat-seafood"
+      },
+      {
+        "path": "meat-seafood/seafood"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/deals-of-the-week"
+      }
+    ]
+  },
+  {
+    "sku": "wild-caught-shrimp",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Wild Caught Shrimp",
+    "slug": "wild-caught-shrimp",
+    "status": "ENABLED",
+    "description": "<p>Wild caught raw shrimp, peeled and deveined with tail on. Cooks in minutes for stir-fries, pasta, and tacos.</p>",
+    "shortDescription": "Peeled and deveined raw shrimp, 16-20 count.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Wild Caught Shrimp | Albertsons",
+      "description": "Peeled and deveined raw shrimp, 16-20 count.",
+      "keywords": [
+        "shrimp",
+        "seafood",
+        "pescatarian",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Open Nature"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Meat & Seafood"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Seafood"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "1 lb"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Gluten Free",
+          "Pescatarian"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Shrimp"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Keep frozen; thaw in refrigerator before cooking."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Vietnam"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "84"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "false"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "meat-seafood"
+      },
+      {
+        "path": "meat-seafood/seafood"
+      }
+    ]
+  },
+  {
+    "sku": "boneless-skinless-chicken-breast",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Boneless Skinless Chicken Breast",
+    "slug": "boneless-skinless-chicken-breast",
+    "status": "ENABLED",
+    "description": "<p>Lean boneless, skinless chicken breasts with no added hormones. A weeknight dinner staple.</p>",
+    "shortDescription": "Fresh boneless, skinless chicken breasts.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Boneless Skinless Chicken Breast | Albertsons",
+      "description": "Fresh boneless, skinless chicken breasts.",
+      "keywords": [
+        "chicken",
+        "breast",
+        "poultry",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature Farms"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Meat & Seafood"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Poultry"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "per lb"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Gluten Free"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Chicken breast"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Keep refrigerated; cook within 2 days."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "USA"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "120"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "false"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "meat-seafood"
+      },
+      {
+        "path": "meat-seafood/poultry"
+      }
+    ]
+  },
+  {
+    "sku": "artisan-sourdough-loaf",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Artisan Sourdough Loaf",
+    "slug": "artisan-sourdough-loaf",
+    "status": "ENABLED",
+    "description": "<p>Baked fresh daily with a crackling crust and a tender, tangy crumb. Perfect for sandwiches and toast.</p>",
+    "shortDescription": "Crusty, tangy sourdough baked fresh in store.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Artisan Sourdough Loaf | Albertsons",
+      "description": "Crusty, tangy sourdough baked fresh in store.",
+      "keywords": [
+        "bread",
+        "sourdough",
+        "bakery",
+        "deal of the week",
+        "deal",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature Select"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Bakery"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Bread"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Deal of the Week"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "16 oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Vegan"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Unbleached flour, water, sourdough culture, salt"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Store at room temperature; freeze to extend freshness."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "USA"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "110"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save $1.49"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "bakery"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/deals-of-the-week"
+      }
+    ]
+  },
+  {
+    "sku": "spaghetti-pasta",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Spaghetti Pasta",
+    "slug": "spaghetti-pasta",
+    "status": "ENABLED",
+    "description": "<p>Classic durum wheat spaghetti with a firm bite. Pairs with any sauce.</p>",
+    "shortDescription": "Classic enriched spaghetti.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Spaghetti Pasta | Albertsons",
+      "description": "Classic enriched spaghetti.",
+      "keywords": [
+        "pasta",
+        "spaghetti",
+        "pantry",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature Select"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Pantry"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Pasta & Grains"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "16 oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Vegan"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Semolina (wheat), niacin, ferrous sulfate, thiamin mononitrate, riboflavin, folic acid"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Store in a cool, dry place."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "USA"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "200"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "false"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "pantry"
+      },
+      {
+        "path": "pantry/pasta-grains"
+      }
+    ]
+  },
+  {
+    "sku": "extra-virgin-olive-oil",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Extra Virgin Olive Oil",
+    "slug": "extra-virgin-olive-oil",
+    "status": "ENABLED",
+    "description": "<p>A fruity, cold-pressed extra virgin olive oil for dressings, dipping, and finishing.</p>",
+    "shortDescription": "Cold-pressed extra virgin olive oil.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Extra Virgin Olive Oil | Albertsons",
+      "description": "Cold-pressed extra virgin olive oil.",
+      "keywords": [
+        "olive oil",
+        "oil",
+        "pantry",
+        "deal of the week",
+        "deal",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature Select"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Pantry"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Oils & Vinegars"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Deal of the Week"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "25.3 fl oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Vegan",
+          "Gluten Free"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "100% extra virgin olive oil"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Store in a cool, dark place."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Italy"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "120"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save $2.50"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "pantry"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/deals-of-the-week"
+      }
+    ]
+  },
+  {
+    "sku": "long-grain-brown-rice",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Long Grain Brown Rice",
+    "slug": "long-grain-brown-rice",
+    "status": "ENABLED",
+    "description": "<p>Nutty, chewy whole grain brown rice. A fiber-rich base for bowls and sides.</p>",
+    "shortDescription": "Whole grain brown rice.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Long Grain Brown Rice | Albertsons",
+      "description": "Whole grain brown rice.",
+      "keywords": [
+        "rice",
+        "brown rice",
+        "grain",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature Select"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Pantry"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Pasta & Grains"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "32 oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Vegan",
+          "Gluten Free"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Whole grain brown rice"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Store in a cool, dry place."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "USA"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "170"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "false"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "pantry"
+      },
+      {
+        "path": "pantry/pasta-grains"
+      }
+    ]
+  },
+  {
+    "sku": "sparkling-water-lime-12pk",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Sparkling Water, Lime",
+    "slug": "sparkling-water-lime-12pk",
+    "status": "ENABLED",
+    "description": "<p>Crisp, refreshing sparkling water with natural lime flavor. Zero calories, zero sweeteners.</p>",
+    "shortDescription": "Zero-calorie lime sparkling water, 12 pack.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Sparkling Water, Lime | Albertsons",
+      "description": "Zero-calorie lime sparkling water, 12 pack.",
+      "keywords": [
+        "sparkling water",
+        "lime",
+        "beverage",
+        "deal of the week",
+        "deal",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature Select"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Beverages"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Sparkling Water"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Deal of the Week"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "12 x 12 fl oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Vegan",
+          "Gluten Free"
+        ]
+      },
+      {
+        "code": "ingredients",
+        "values": [
+          "Carbonated water, natural flavor"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Store in a cool place."
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "USA"
+        ]
+      },
+      {
+        "code": "calories_per_serving",
+        "values": [
+          "0"
+        ]
+      },
+      {
+        "code": "deal_of_the_week",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save $1.50"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "beverages"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/deals-of-the-week"
+      }
+    ]
+  }
+]

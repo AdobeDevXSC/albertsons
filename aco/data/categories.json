@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Produce",
+    "slug": "produce",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Produce - Fruit",
+    "slug": "produce/fruit",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Produce - Vegetables",
+    "slug": "produce/vegetables",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Dairy & Eggs",
+    "slug": "dairy-eggs",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Dairy & Eggs - Milk",
+    "slug": "dairy-eggs/milk",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Dairy & Eggs - Eggs",
+    "slug": "dairy-eggs/eggs",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Meat & Seafood",
+    "slug": "meat-seafood",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Meat & Seafood - Seafood",
+    "slug": "meat-seafood/seafood",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Meat & Seafood - Poultry",
+    "slug": "meat-seafood/poultry",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Bakery",
+    "slug": "bakery",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Pantry",
+    "slug": "pantry",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Pantry - Pasta & Grains",
+    "slug": "pantry/pasta-grains",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Beverages",
+    "slug": "beverages",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Deals",
+    "slug": "deals",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Deals - Deals of the Week",
+    "slug": "deals/deals-of-the-week",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  }
+]
