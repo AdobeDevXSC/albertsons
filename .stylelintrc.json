@@ -1,3 +1,23 @@
 {
-  "extends": ["stylelint-config-standard"]
+  "extends": ["stylelint-config-standard"],
+  "overrides": [
+    {
+      "files": [
+        "blocks/commerce-*/*.css",
+        "blocks/product-details/*.css",
+        "blocks/product-list-page/*.css",
+        "blocks/product-recommendations/*.css",
+        "blocks/enrichment/*.css",
+        "blocks/targeted-block/*.css",
+        "blocks/widget/*.css",
+        "styles/commerce.css",
+        "scripts/components/**/*.css",
+        "styles/commerce-modal.css"
+      ],
+      "rules": {
+        "media-feature-range-notation": "prefix",
+        "selector-class-pattern": null
+      }
+    }
+  ]
 }

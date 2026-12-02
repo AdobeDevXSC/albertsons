@@ -24,6 +24,15 @@ import {
 } from '../plugins/martech/src/index.js';
 import { getAllMetadata, getLocale, isUE } from './shared.js';
 import { initPageSchemas } from './schema.js';
+import {
+  buildPDPBlock,
+  getProductSku,
+  initializeCommerce,
+  loadCommerceEager,
+  loadCommerceLazy,
+  applyTemplates,
+  decorateLinks,
+} from './commerce.js';
 import dynamicBlocks from '../blocks/dynamic/index.js';
 
 // --- BEGIN DM/Scene7 auto-block (excat-generated) ---
@@ -325,6 +334,10 @@ function buildAutoBlocks(main) {
   try {
     buildEmbedBlocks(main);
     buildDynamicMediaImages(main);
+    // auto-block PDP: pages with a product sku in metadata get a product-details block
+    if (getProductSku() && !document.querySelector('.product-details')) {
+      buildPDPBlock(main);
+    }
   } catch (error) {
     console.error('Auto Blocking failed', error);
   }
@@ -554,7 +567,20 @@ async function loadEager(doc) {
       const { loadEager: runEager } = await import('../plugins/experimentation/src/index.js');
       await runEager(document, { audiences: AUDIENCES }, getExperimentationContext());
     }
+    // Commerce: configure drop-ins; on failure keep rendering the page as a plain CMS page.
+    try {
+      await initializeCommerce();
+      decorateLinks(main);
+    } catch (e) {
+      console.error('Error initializing commerce configuration:', e);
+    }
     decorateMain(main);
+    try {
+      applyTemplates(doc);
+      await loadCommerceEager();
+    } catch (e) {
+      console.error('Error loading commerce content:', e);
+    }
     // Re-decorate EDS block markup that a Target offer injects after decoration has
     // already run (e.g. a replaceHtml offer that brings in authored block HTML). Started
     // before martechEager applies propositions so the observer is live when offers land.
@@ -606,6 +632,11 @@ async function loadLazy(doc) {
   if (hash && element) element.scrollIntoView();
 
   loadFooter(footerEl);
+  try {
+    await loadCommerceLazy();
+  } catch (e) {
+    console.error('Error loading commerce lazy content:', e);
+  }
   if (!IS_EDITOR) await martechLazy();
 
   /* Scroll reveal: sections below the viewport animate in as they enter */
@@ -699,6 +730,7 @@ function loadDelayed() {
   window.setTimeout(() => {
     if (!IS_EDITOR) martechDelayed();
     import('./delayed.js');
+    import('./consent-check.js');
   }, 3000);
 }
 
