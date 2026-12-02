@@ -1,7 +1,7 @@
 [
   {
-    "name": "Produce",
-    "slug": "produce",
+    "name": "Dairy, Eggs & Cheese",
+    "slug": "dairy-eggs-cheese",
     "source": {
       "locale": "en-US"
     },
@@ -10,8 +10,8 @@
     ]
   },
   {
-    "name": "Produce - Fruit",
-    "slug": "produce/fruit",
+    "name": "Dairy, Eggs & Cheese - Milk & Cream",
+    "slug": "dairy-eggs-cheese/milk-cream",
     "source": {
       "locale": "en-US"
     },
@@ -20,8 +20,8 @@
     ]
   },
   {
-    "name": "Produce - Vegetables",
-    "slug": "produce/vegetables",
+    "name": "Dairy, Eggs & Cheese - Milk & Cream - Eggnog",
+    "slug": "dairy-eggs-cheese/milk-cream/eggnog",
     "source": {
       "locale": "en-US"
     },
@@ -30,8 +30,8 @@
     ]
   },
   {
-    "name": "Dairy & Eggs",
-    "slug": "dairy-eggs",
+    "name": "Dairy, Eggs & Cheese - Milk & Cream - Coffee Creamer",
+    "slug": "dairy-eggs-cheese/milk-cream/coffee-creamer",
     "source": {
       "locale": "en-US"
     },
@@ -40,8 +40,8 @@
     ]
   },
   {
-    "name": "Dairy & Eggs - Milk",
-    "slug": "dairy-eggs/milk",
+    "name": "Bread & Bakery",
+    "slug": "bread-bakery",
     "source": {
       "locale": "en-US"
     },
@@ -50,8 +50,8 @@
     ]
   },
   {
-    "name": "Dairy & Eggs - Eggs",
-    "slug": "dairy-eggs/eggs",
+    "name": "Bread & Bakery - Custom Cakes & Cupcakes",
+    "slug": "bread-bakery/custom-cakes-cupcakes",
     "source": {
       "locale": "en-US"
     },
@@ -60,8 +60,8 @@
     ]
   },
   {
-    "name": "Meat & Seafood",
-    "slug": "meat-seafood",
+    "name": "Bread & Bakery - Custom Cakes & Cupcakes - Candle & Decorating Kits",
+    "slug": "bread-bakery/custom-cakes-cupcakes/candle-decorating-kits",
     "source": {
       "locale": "en-US"
     },
@@ -70,8 +70,8 @@
     ]
   },
   {
-    "name": "Meat & Seafood - Seafood",
-    "slug": "meat-seafood/seafood",
+    "name": "Bread & Bakery - Cookies & Bakery Snacks",
+    "slug": "bread-bakery/cookies-bakery-snacks",
     "source": {
       "locale": "en-US"
     },
@@ -80,8 +80,8 @@
     ]
   },
   {
-    "name": "Meat & Seafood - Poultry",
-    "slug": "meat-seafood/poultry",
+    "name": "Bread & Bakery - Cookies & Bakery Snacks - Cookies & Brownies",
+    "slug": "bread-bakery/cookies-bakery-snacks/cookies-brownies",
     "source": {
       "locale": "en-US"
     },
@@ -90,8 +90,8 @@
     ]
   },
   {
-    "name": "Bakery",
-    "slug": "bakery",
+    "name": "Cookies, Snacks & Candy",
+    "slug": "cookies-snacks-candy",
     "source": {
       "locale": "en-US"
     },
@@ -100,8 +100,8 @@
     ]
   },
   {
-    "name": "Pantry",
-    "slug": "pantry",
+    "name": "Cookies, Snacks & Candy - Cookies",
+    "slug": "cookies-snacks-candy/cookies",
     "source": {
       "locale": "en-US"
     },
@@ -110,8 +110,28 @@
     ]
   },
   {
-    "name": "Pantry - Pasta & Grains",
-    "slug": "pantry/pasta-grains",
+    "name": "Cookies, Snacks & Candy - Candy",
+    "slug": "cookies-snacks-candy/candy",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Cookies, Snacks & Candy - Candy - Seasonal",
+    "slug": "cookies-snacks-candy/candy-seasonal",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Cookies, Snacks & Candy - Candy - Seasonal - Christmas Candy",
+    "slug": "cookies-snacks-candy/candy-seasonal/christmas-candy",
     "source": {
       "locale": "en-US"
     },
@@ -130,8 +150,8 @@
     ]
   },
   {
-    "name": "Deals",
-    "slug": "deals",
+    "name": "Beverages - Tea",
+    "slug": "beverages/tea",
     "source": {
       "locale": "en-US"
     },
@@ -140,8 +160,18 @@
     ]
   },
   {
-    "name": "Deals - Deals of the Week",
-    "slug": "deals/deals-of-the-week",
+    "name": "Beverages - Tea - Tea Bags",
+    "slug": "beverages/tea/tea-bags",
+    "source": {
+      "locale": "en-US"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Seasonal Flavors",
+    "slug": "seasonal-flavors",
     "source": {
       "locale": "en-US"
     },

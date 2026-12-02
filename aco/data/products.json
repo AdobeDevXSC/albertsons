@@ -1,27 +1,38 @@
 [
   {
-    "sku": "honeycrisp-apples",
+    "sku": "970671532",
     "source": {
       "locale": "en-US"
     },
-    "name": "Honeycrisp Apples",
-    "slug": "honeycrisp-apples",
+    "name": "Lucerne Eggnog Holiday Half Gallon - 64 Fl. Oz.",
+    "slug": "lucerne-eggnog-holiday-half-gallon-64-fl-oz",
     "status": "ENABLED",
-    "description": "<p>Honeycrisp apples are known for an explosively crisp bite and balanced sweet-tart flavor. Great for snacking, slicing into salads, or baking.</p>",
-    "shortDescription": "Crisp, juicy, sweet-tart apples. Sold by the pound.",
+    "description": "<p>Limited edition holiday eggnog from Lucerne, Albertsons' oldest dairy brand. Ultra-pasteurized and homogenized, with natural and artificial flavors, made with milk from cows not treated with rBST. Non-alcoholic.</p>",
+    "shortDescription": "Limited edition holiday eggnog from Lucerne. Ultra-pasteurized, made with milk from cows not treated with rBST.",
     "visibleIn": [
       "CATALOG",
       "SEARCH"
     ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/970671532?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Lucerne Eggnog Holiday Half Gallon - 64 Fl. Oz.",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
     "metaTags": {
-      "title": "Buy Honeycrisp Apples | Albertsons",
-      "description": "Crisp, juicy, sweet-tart apples. Sold by the pound.",
+      "title": "Buy Lucerne Eggnog Holiday Half Gallon - 64 Fl. Oz. | Albertsons",
+      "description": "Limited edition holiday eggnog from Lucerne. Ultra-pasteurized, made with milk from cows not treated with rBST.",
       "keywords": [
-        "apple",
-        "fruit",
-        "honeycrisp",
-        "deal of the week",
-        "deal",
+        "eggnog",
+        "holiday",
+        "lucerne",
+        "dairy",
+        "seasonal flavors",
         "albertsons"
       ]
     },
@@ -29,113 +40,109 @@
       {
         "code": "brand",
         "values": [
-          "Signature Farms"
+          "Lucerne"
         ]
       },
       {
         "code": "product_family",
         "values": [
-          "Produce"
+          "Dairy, Eggs & Cheese"
         ]
       },
       {
         "code": "product_type",
         "values": [
-          "Fruit"
+          "Eggnog"
         ]
       },
       {
         "code": "badge",
         "values": [
-          "Deal of the Week"
+          "Limited Edition"
         ]
       },
       {
         "code": "size",
         "values": [
-          "per lb"
+          "64 fl oz (half gallon)"
         ]
       },
       {
         "code": "dietary",
         "values": [
-          "Vegan",
-          "Gluten Free"
+          "Artificial Sweetener Free",
+          "Vegetarian"
         ]
       },
       {
-        "code": "ingredients",
-        "values": [
-          "Apples"
-        ]
-      },
-      {
-        "code": "storage_instructions",
-        "values": [
-          "Refrigerate for best freshness."
-        ]
-      },
-      {
-        "code": "country_of_origin",
-        "values": [
-          "USA"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "95"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
+        "code": "snap_eligible",
         "values": [
           "true"
         ]
       },
       {
-        "code": "deal_description",
+        "code": "albertsons_item_id",
         "values": [
-          "Save $1.00/lb"
+          "970671532"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
         ]
       }
     ],
     "routes": [
       {
-        "path": "produce"
+        "path": "dairy-eggs-cheese"
       },
       {
-        "path": "produce/fruit"
+        "path": "dairy-eggs-cheese/milk-cream"
       },
       {
-        "path": "deals"
+        "path": "dairy-eggs-cheese/milk-cream/eggnog"
       },
       {
-        "path": "deals/deals-of-the-week"
+        "path": "seasonal-flavors"
       }
     ]
   },
   {
-    "sku": "organic-bananas",
+    "sku": "971102733",
     "source": {
       "locale": "en-US"
     },
-    "name": "Organic Bananas",
-    "slug": "organic-bananas",
+    "name": "Overjoyed House Gingerbread Kit - 1 Each",
+    "slug": "overjoyed-house-gingerbread-kit-1-each",
     "status": "ENABLED",
-    "description": "<p>Organic bananas with a naturally sweet flavor. A portable, potassium-rich snack, ideal for smoothies and baking.</p>",
-    "shortDescription": "Fair-trade organic bananas, sold by the pound.",
+    "description": "<p>Limited edition gingerbread house kit that includes pre-baked gingerbread cookies, assorted candy and easy-to-use icing with a tip. Ready to build, makes 1 house. Made in a peanut and tree nut free facility.</p>",
+    "shortDescription": "Limited edition gingerbread house kit with pre-baked cookies, candy and icing. Makes 1 house.",
     "visibleIn": [
       "CATALOG",
       "SEARCH"
     ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/971102733?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Overjoyed House Gingerbread Kit - 1 Each",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
     "metaTags": {
-      "title": "Buy Organic Bananas | Albertsons",
-      "description": "Fair-trade organic bananas, sold by the pound.",
+      "title": "Buy Overjoyed House Gingerbread Kit - 1 Each | Albertsons",
+      "description": "Limited edition gingerbread house kit with pre-baked cookies, candy and icing. Makes 1 house.",
       "keywords": [
-        "banana",
-        "organic",
-        "fruit",
+        "gingerbread",
+        "house",
+        "kit",
+        "holiday",
+        "overjoyed",
+        "seasonal flavors",
         "albertsons"
       ]
     },
@@ -143,214 +150,108 @@
       {
         "code": "brand",
         "values": [
-          "O Organics"
+          "Overjoyed"
         ]
       },
       {
         "code": "product_family",
         "values": [
-          "Produce"
+          "Bread & Bakery"
         ]
       },
       {
         "code": "product_type",
         "values": [
-          "Fruit"
-        ]
-      },
-      {
-        "code": "size",
-        "values": [
-          "per lb"
-        ]
-      },
-      {
-        "code": "dietary",
-        "values": [
-          "Vegan",
-          "Gluten Free",
-          "Organic"
-        ]
-      },
-      {
-        "code": "ingredients",
-        "values": [
-          "Organic bananas"
-        ]
-      },
-      {
-        "code": "storage_instructions",
-        "values": [
-          "Store at room temperature."
-        ]
-      },
-      {
-        "code": "country_of_origin",
-        "values": [
-          "Ecuador"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "105"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
-        "values": [
-          "false"
-        ]
-      }
-    ],
-    "routes": [
-      {
-        "path": "produce"
-      },
-      {
-        "path": "produce/fruit"
-      }
-    ]
-  },
-  {
-    "sku": "organic-baby-spinach",
-    "source": {
-      "locale": "en-US"
-    },
-    "name": "Organic Baby Spinach",
-    "slug": "organic-baby-spinach",
-    "status": "ENABLED",
-    "description": "<p>Pre-washed organic baby spinach, ready for salads, smoothies, or a quick saute.</p>",
-    "shortDescription": "Pre-washed tender baby spinach leaves.",
-    "visibleIn": [
-      "CATALOG",
-      "SEARCH"
-    ],
-    "metaTags": {
-      "title": "Buy Organic Baby Spinach | Albertsons",
-      "description": "Pre-washed tender baby spinach leaves.",
-      "keywords": [
-        "spinach",
-        "salad",
-        "greens",
-        "organic",
-        "deal of the week",
-        "deal",
-        "albertsons"
-      ]
-    },
-    "attributes": [
-      {
-        "code": "brand",
-        "values": [
-          "O Organics"
-        ]
-      },
-      {
-        "code": "product_family",
-        "values": [
-          "Produce"
-        ]
-      },
-      {
-        "code": "product_type",
-        "values": [
-          "Vegetables"
+          "Candle & Decorating Kits"
         ]
       },
       {
         "code": "badge",
         "values": [
-          "Deal of the Week"
+          "Limited Edition"
         ]
       },
       {
         "code": "size",
         "values": [
-          "5 oz"
-        ]
-      },
-      {
-        "code": "dietary",
-        "values": [
-          "Vegan",
-          "Gluten Free",
-          "Organic"
-        ]
-      },
-      {
-        "code": "ingredients",
-        "values": [
-          "Organic baby spinach"
-        ]
-      },
-      {
-        "code": "storage_instructions",
-        "values": [
-          "Keep refrigerated."
+          "1 each"
         ]
       },
       {
         "code": "country_of_origin",
         "values": [
-          "USA"
+          "Canada"
         ]
       },
       {
-        "code": "calories_per_serving",
-        "values": [
-          "20"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
+        "code": "snap_eligible",
         "values": [
           "true"
         ]
       },
       {
-        "code": "deal_description",
+        "code": "albertsons_item_id",
         "values": [
-          "Save $1.50"
+          "971102733"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
         ]
       }
     ],
     "routes": [
       {
-        "path": "produce"
+        "path": "bread-bakery"
       },
       {
-        "path": "produce/vegetables"
+        "path": "bread-bakery/custom-cakes-cupcakes"
       },
       {
-        "path": "deals"
+        "path": "bread-bakery/custom-cakes-cupcakes/candle-decorating-kits"
       },
       {
-        "path": "deals/deals-of-the-week"
+        "path": "seasonal-flavors"
       }
     ]
   },
   {
-    "sku": "roma-tomatoes",
+    "sku": "970479721",
     "source": {
       "locale": "en-US"
     },
-    "name": "Roma Tomatoes",
-    "slug": "roma-tomatoes",
+    "name": "Overjoyed Classic Holiday Cookie Kit - 12 Each",
+    "slug": "overjoyed-classic-holiday-cookie-kit-12-each",
     "status": "ENABLED",
-    "description": "<p>Roma tomatoes have thick flesh and few seeds, making them ideal for sauces, roasting, and fresh salsas.</p>",
-    "shortDescription": "Meaty Roma tomatoes, ideal for sauces and salads.",
+    "description": "<p>Limited edition decorating kit with 12 pre-baked gingerbread cookies in holiday shapes, pre-made icing writers (white, black, green and red), a festive candy pouch and a glitter sugar pouch. Made in a peanut and tree nut free facility.</p>",
+    "shortDescription": "Limited edition kit with 12 pre-baked holiday cookies, icing writers, candy and glitter sugar.",
     "visibleIn": [
       "CATALOG",
       "SEARCH"
     ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/970479721?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Overjoyed Classic Holiday Cookie Kit - 12 Each",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
     "metaTags": {
-      "title": "Buy Roma Tomatoes | Albertsons",
-      "description": "Meaty Roma tomatoes, ideal for sauces and salads.",
+      "title": "Buy Overjoyed Classic Holiday Cookie Kit - 12 Each | Albertsons",
+      "description": "Limited edition kit with 12 pre-baked holiday cookies, icing writers, candy and glitter sugar.",
       "keywords": [
-        "tomato",
-        "roma",
-        "vegetable",
+        "cookie",
+        "kit",
+        "holiday",
+        "decorating",
+        "overjoyed",
+        "seasonal flavors",
         "albertsons"
       ]
     },
@@ -358,44 +259,947 @@
       {
         "code": "brand",
         "values": [
-          "Signature Farms"
+          "Overjoyed"
         ]
       },
       {
         "code": "product_family",
         "values": [
-          "Produce"
+          "Bread & Bakery"
         ]
       },
       {
         "code": "product_type",
         "values": [
-          "Vegetables"
+          "Cookies & Brownies"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Limited Edition"
         ]
       },
       {
         "code": "size",
         "values": [
-          "per lb"
+          "12 each"
         ]
       },
       {
         "code": "dietary",
         "values": [
-          "Vegan",
-          "Gluten Free"
+          "Tree Nut Free",
+          "Peanut Free"
         ]
       },
       {
-        "code": "ingredients",
+        "code": "country_of_origin",
         "values": [
-          "Roma tomatoes"
+          "Canada"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "970479721"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "bread-bakery"
+      },
+      {
+        "path": "bread-bakery/cookies-bakery-snacks"
+      },
+      {
+        "path": "bread-bakery/cookies-bakery-snacks/cookies-brownies"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "136100019",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Shamrock Farms Traditional Eggnog - 32 Fl. Oz.",
+    "slug": "shamrock-farms-traditional-eggnog-32-fl-oz",
+    "status": "ENABLED",
+    "description": "<p>Rich, creamy ultra-pasteurized eggnog made with cream and milk from local family farms and a custom blend of holiday spices. Shamrock Farms pledges not to treat its cows with the growth hormone rBST.</p>",
+    "shortDescription": "Rich, creamy ultra-pasteurized eggnog with a custom blend of warm holiday spices. rBST free pledge.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/136100019?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Shamrock Farms Traditional Eggnog - 32 Fl. Oz.",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Shamrock Farms Traditional Eggnog - 32 Fl. Oz. | Albertsons",
+      "description": "Rich, creamy ultra-pasteurized eggnog with a custom blend of warm holiday spices. rBST free pledge.",
+      "keywords": [
+        "eggnog",
+        "holiday",
+        "shamrock farms",
+        "dairy",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Shamrock Farms"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Eggnog"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "32 fl oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Artificial Sweetener Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "136100019"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/eggnog"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "970950968",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Signature Select Shortbread Cranberry Orange Cookies 5.3 Ounce - 5.3 OZ",
+    "slug": "signature-select-shortbread-cranberry-orange-cookies-5-3-oz-5-3-oz",
+    "status": "ENABLED",
+    "description": "<p>Limited edition shortbread cookies with cranberry and orange from Signature SELECT. Made in Scotland.</p>",
+    "shortDescription": "Limited edition cranberry orange shortbread cookies, made in Scotland.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/970950968?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Signature Select Shortbread Cranberry Orange Cookies 5.3 Ounce - 5.3 OZ",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Signature Select Shortbread Cranberry Orange Cookies 5.3 Ounce - 5.3 OZ | Albertsons",
+      "description": "Limited edition cranberry orange shortbread cookies, made in Scotland.",
+      "keywords": [
+        "shortbread",
+        "cookies",
+        "cranberry",
+        "orange",
+        "signature select",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature SELECT"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Cookies, Snacks & Candy"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Cookies"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Limited Edition"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "5.3 oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "No Artificial Colors",
+          "No Artificial Preservatives",
+          "Artificial Sweetener Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Scotland"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "970950968"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "cookies-snacks-candy"
+      },
+      {
+        "path": "cookies-snacks-candy/cookies"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "960539334",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Overjoyed Pre-Built Gingerbread House Kit - 1 Each",
+    "slug": "overjoyed-pre-built-gingerbread-house-kit-1-each",
+    "status": "ENABLED",
+    "description": "<p>Limited edition pre-built gingerbread house kit that includes the pre-built house, white icing with a tip, green gummy trees, gumballs, mini jellies, festive light candies and festive quins. Makes 1 house. Made in a peanut and tree nut free facility.</p>",
+    "shortDescription": "Limited edition pre-built gingerbread house, ready to decorate with icing and candy.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/960539334?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Overjoyed Pre-Built Gingerbread House Kit - 1 Each",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Overjoyed Pre-Built Gingerbread House Kit - 1 Each | Albertsons",
+      "description": "Limited edition pre-built gingerbread house, ready to decorate with icing and candy.",
+      "keywords": [
+        "gingerbread",
+        "house",
+        "pre-built",
+        "kit",
+        "holiday",
+        "overjoyed",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Overjoyed"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Bread & Bakery"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Cookies & Brownies"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Limited Edition"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "1 each"
+        ]
+      },
+      {
+        "code": "country_of_origin",
+        "values": [
+          "Canada"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "960539334"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "bread-bakery"
+      },
+      {
+        "path": "bread-bakery/cookies-bakery-snacks"
+      },
+      {
+        "path": "bread-bakery/cookies-bakery-snacks/cookies-brownies"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "136450044",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Nestle Coffee mate Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz",
+    "slug": "nestle-coffee-mate-peppermint-mocha-liquid-coffee-creamer-32-fl-oz",
+    "status": "ENABLED",
+    "description": "<p>Peppermint mocha flavored non-dairy liquid coffee creamer for hot or iced coffee, with up to 63 servings. Cholesterol-free and gluten-free. Keep refrigerated and use within 14 days of opening.</p>",
+    "shortDescription": "Peppermint mocha flavored non-dairy liquid coffee creamer, up to 63 servings.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/136450044?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Nestle Coffee mate Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Nestle Coffee mate Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz | Albertsons",
+      "description": "Peppermint mocha flavored non-dairy liquid coffee creamer, up to 63 servings.",
+      "keywords": [
+        "creamer",
+        "peppermint mocha",
+        "coffee",
+        "nestle",
+        "coffee mate",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Nestle Coffee mate"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Coffee Creamer"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "32 fl oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Low Sodium",
+          "Artificial Sweetener Free",
+          "Gluten Free",
+          "Vegetarian"
         ]
       },
       {
         "code": "storage_instructions",
         "values": [
-          "Store at room temperature until ripe."
+          "Keep refrigerated. Use within 14 days after opening."
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "136450044"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/coffee-creamer"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "971076024",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Chobani Coffee Creamer Peppermint Mocha 24 Fl Oz - 24 FZ",
+    "slug": "chobani-coffee-creamer-peppermint-mocha-24-fl-oz-24-fz",
+    "status": "ENABLED",
+    "description": "<p>Limited batch peppermint mocha coffee creamer made with farm-fresh cream, real milk, cane sugar and natural flavors. No artificial flavors, sweeteners or preservatives, and no carrageenan.</p>",
+    "shortDescription": "Limited batch peppermint mocha creamer made with real cream, milk, cane sugar and natural flavors.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/971076024?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Chobani Coffee Creamer Peppermint Mocha 24 Fl Oz - 24 FZ",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Chobani Coffee Creamer Peppermint Mocha 24 Fl Oz - 24 FZ | Albertsons",
+      "description": "Limited batch peppermint mocha creamer made with real cream, milk, cane sugar and natural flavors.",
+      "keywords": [
+        "creamer",
+        "peppermint mocha",
+        "coffee",
+        "chobani",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Chobani"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Coffee Creamer"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "24 fl oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Low Sodium",
+          "No Artificial Preservatives",
+          "Artificial Sweetener Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "971076024"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/coffee-creamer"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "960145093",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Nestle Coffee mate Zero Sugar Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz",
+    "slug": "nestle-coffee-mate-zero-sugar-peppermint-mocha-liquid-coffee-creamer-32-fl-oz",
+    "status": "ENABLED",
+    "description": "<p>Zero sugar peppermint mocha flavored non-dairy liquid coffee creamer for hot or iced coffee, with up to 63 servings. Cholesterol-free, zero sugar and gluten-free. Keep refrigerated and use within 14 days of opening.</p>",
+    "shortDescription": "Zero sugar peppermint mocha flavored non-dairy liquid coffee creamer, up to 63 servings.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/960145093?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Nestle Coffee mate Zero Sugar Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Nestle Coffee mate Zero Sugar Peppermint Mocha Liquid Coffee Creamer - 32 Fl Oz | Albertsons",
+      "description": "Zero sugar peppermint mocha flavored non-dairy liquid coffee creamer, up to 63 servings.",
+      "keywords": [
+        "creamer",
+        "zero sugar",
+        "peppermint mocha",
+        "coffee",
+        "nestle",
+        "coffee mate",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Nestle Coffee mate"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Coffee Creamer"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "32 fl oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Carb-Conscious",
+          "No Added Sugars",
+          "Diabetes Lifestyle",
+          "Low Sodium",
+          "Gluten Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "storage_instructions",
+        "values": [
+          "Keep refrigerated. Use within 14 days after opening."
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "960145093"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/coffee-creamer"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "970008426",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Darigold Old Fashioned Cage Free Eggnog - 32 Fl. Oz.",
+    "slug": "darigold-old-fashioned-cage-free-eggnog-32-fl-oz",
+    "status": "ENABLED",
+    "description": "<p>Extra rich and creamy (7% milkfat) old fashioned eggnog with a custard flavor and hints of nutmeg, cinnamon and ginger. Cage free, gluten free, ultra-pasteurized, and made with milk from family farms that do not use rBST. Limited seasonal availability.</p>",
+    "shortDescription": "Extra rich and creamy old fashioned eggnog with custard flavor and hints of nutmeg, cinnamon and ginger.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/970008426?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Darigold Old Fashioned Cage Free Eggnog - 32 Fl. Oz.",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Darigold Old Fashioned Cage Free Eggnog - 32 Fl. Oz. | Albertsons",
+      "description": "Extra rich and creamy old fashioned eggnog with custard flavor and hints of nutmeg, cinnamon and ginger.",
+      "keywords": [
+        "eggnog",
+        "holiday",
+        "darigold",
+        "dairy",
+        "cage free",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Darigold"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dairy, Eggs & Cheese"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Eggnog"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "32 fl oz (1 qt)"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Gluten Free",
+          "Vegetarian"
+        ]
+      },
+      {
+        "code": "snap_eligible",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "albertsons_item_id",
+        "values": [
+          "970008426"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "dairy-eggs-cheese"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream"
+      },
+      {
+        "path": "dairy-eggs-cheese/milk-cream/eggnog"
+      },
+      {
+        "path": "seasonal-flavors"
+      }
+    ]
+  },
+  {
+    "sku": "960161754",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Signature SELECT Candy Peppermint Starlights - 9 Oz",
+    "slug": "signature-select-candy-peppermint-starlights-9-oz",
+    "status": "ENABLED",
+    "description": "<p>Naturally flavored peppermint starlight candies from Signature SELECT. Product of Mexico.</p>",
+    "shortDescription": "Naturally flavored peppermint starlight candies.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/960161754?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Signature SELECT Candy Peppermint Starlights - 9 Oz",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
+    "metaTags": {
+      "title": "Buy Signature SELECT Candy Peppermint Starlights - 9 Oz | Albertsons",
+      "description": "Naturally flavored peppermint starlight candies.",
+      "keywords": [
+        "candy",
+        "peppermint",
+        "starlights",
+        "signature select",
+        "seasonal flavors",
+        "albertsons"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Signature SELECT"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Cookies, Snacks & Candy"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Candy"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Seasonal"
+        ]
+      },
+      {
+        "code": "size",
+        "values": [
+          "9 oz"
+        ]
+      },
+      {
+        "code": "dietary",
+        "values": [
+          "Artificial Sweetener Free",
+          "Vegetarian"
         ]
       },
       {
@@ -405,50 +1209,70 @@
         ]
       },
       {
-        "code": "calories_per_serving",
+        "code": "snap_eligible",
         "values": [
-          "22"
+          "false"
         ]
       },
       {
-        "code": "deal_of_the_week",
+        "code": "albertsons_item_id",
         "values": [
-          "false"
+          "960161754"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
         ]
       }
     ],
     "routes": [
       {
-        "path": "produce"
+        "path": "cookies-snacks-candy"
       },
       {
-        "path": "produce/vegetables"
+        "path": "cookies-snacks-candy/candy"
+      },
+      {
+        "path": "seasonal-flavors"
       }
     ]
   },
   {
-    "sku": "whole-milk-gallon",
+    "sku": "971044943",
     "source": {
       "locale": "en-US"
     },
-    "name": "Whole Milk",
-    "slug": "whole-milk-gallon",
+    "name": "Starbucks Creamer Peppermint Mocha 28 Floz - 28 FZ",
+    "slug": "starbucks-creamer-peppermint-mocha-28-floz-28-fz",
     "status": "ENABLED",
-    "description": "<p>Fresh whole milk fortified with vitamin D. Creamy and full-flavored for drinking, cereal, and cooking.</p>",
-    "shortDescription": "Vitamin D whole milk, one gallon.",
+    "description": "<p>Peppermint mocha flavored dairy coffee creamer inspired by the Starbucks Peppermint Mocha Latte, with cool peppermint and rich chocolate flavors. Works in hot or iced coffee.</p>",
+    "shortDescription": "Peppermint mocha flavored coffee creamer inspired by the Starbucks Peppermint Mocha Latte.",
     "visibleIn": [
       "CATALOG",
       "SEARCH"
     ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/971044943?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Starbucks Creamer Peppermint Mocha 28 Floz - 28 FZ",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
     "metaTags": {
-      "title": "Buy Whole Milk | Albertsons",
-      "description": "Vitamin D whole milk, one gallon.",
+      "title": "Buy Starbucks Creamer Peppermint Mocha 28 Floz - 28 FZ | Albertsons",
+      "description": "Peppermint mocha flavored coffee creamer inspired by the Starbucks Peppermint Mocha Latte.",
       "keywords": [
-        "milk",
-        "whole milk",
-        "dairy",
-        "deal of the week",
-        "deal",
+        "creamer",
+        "peppermint mocha",
+        "coffee",
+        "starbucks",
+        "seasonal flavors",
         "albertsons"
       ]
     },
@@ -456,112 +1280,110 @@
       {
         "code": "brand",
         "values": [
-          "Lucerne"
+          "Starbucks"
         ]
       },
       {
         "code": "product_family",
         "values": [
-          "Dairy & Eggs"
+          "Dairy, Eggs & Cheese"
         ]
       },
       {
         "code": "product_type",
         "values": [
-          "Milk"
+          "Coffee Creamer"
         ]
       },
       {
         "code": "badge",
         "values": [
-          "Deal of the Week"
+          "Seasonal"
         ]
       },
       {
         "code": "size",
         "values": [
-          "1 gal"
+          "28 fl oz"
         ]
       },
       {
         "code": "dietary",
         "values": [
-          "Gluten Free"
+          "Low Sodium",
+          "No Artificial Preservatives",
+          "Artificial Sweetener Free",
+          "Vegetarian"
         ]
       },
       {
-        "code": "ingredients",
-        "values": [
-          "Grade A whole milk, vitamin D3"
-        ]
-      },
-      {
-        "code": "storage_instructions",
-        "values": [
-          "Keep refrigerated at 40F or below."
-        ]
-      },
-      {
-        "code": "country_of_origin",
-        "values": [
-          "USA"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "150"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
+        "code": "snap_eligible",
         "values": [
           "true"
         ]
       },
       {
-        "code": "deal_description",
+        "code": "albertsons_item_id",
         "values": [
-          "Save $0.80"
+          "971044943"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
         ]
       }
     ],
     "routes": [
       {
-        "path": "dairy-eggs"
+        "path": "dairy-eggs-cheese"
       },
       {
-        "path": "dairy-eggs/milk"
+        "path": "dairy-eggs-cheese/milk-cream"
       },
       {
-        "path": "deals"
+        "path": "dairy-eggs-cheese/milk-cream/coffee-creamer"
       },
       {
-        "path": "deals/deals-of-the-week"
+        "path": "seasonal-flavors"
       }
     ]
   },
   {
-    "sku": "large-grade-a-eggs-dozen",
+    "sku": "960258398",
     "source": {
       "locale": "en-US"
     },
-    "name": "Large Grade A Eggs",
-    "slug": "large-grade-a-eggs-dozen",
+    "name": "Rl Alberts Advent Calendar - 1.76 Z",
+    "slug": "rl-alberts-advent-calendar-1-76-z",
     "status": "ENABLED",
-    "description": "<p>Large Grade A white eggs, a versatile staple for breakfast, baking, and everything in between.</p>",
-    "shortDescription": "One dozen large Grade A eggs.",
+    "description": "<p>RL Alberts advent calendar, 1.76 oz. Part of the Christmas candy assortment.</p>",
+    "shortDescription": "RL Alberts advent calendar, 1.76 oz.",
     "visibleIn": [
       "CATALOG",
       "SEARCH"
     ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/960258398?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Rl Alberts Advent Calendar - 1.76 Z",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
     "metaTags": {
-      "title": "Buy Large Grade A Eggs | Albertsons",
-      "description": "One dozen large Grade A eggs.",
+      "title": "Buy Rl Alberts Advent Calendar - 1.76 Z | Albertsons",
+      "description": "RL Alberts advent calendar, 1.76 oz.",
       "keywords": [
-        "eggs",
-        "dozen",
-        "breakfast",
+        "advent calendar",
+        "christmas",
+        "candy",
+        "rl alberts",
+        "seasonal flavors",
         "albertsons"
       ]
     },
@@ -569,211 +1391,114 @@
       {
         "code": "brand",
         "values": [
-          "Lucerne"
+          "RL Alberts"
         ]
       },
       {
         "code": "product_family",
         "values": [
-          "Dairy & Eggs"
+          "Cookies, Snacks & Candy"
         ]
       },
       {
         "code": "product_type",
         "values": [
-          "Eggs"
-        ]
-      },
-      {
-        "code": "size",
-        "values": [
-          "12 ct"
-        ]
-      },
-      {
-        "code": "dietary",
-        "values": [
-          "Gluten Free"
-        ]
-      },
-      {
-        "code": "ingredients",
-        "values": [
-          "Eggs"
-        ]
-      },
-      {
-        "code": "storage_instructions",
-        "values": [
-          "Keep refrigerated at 40F or below."
-        ]
-      },
-      {
-        "code": "country_of_origin",
-        "values": [
-          "USA"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "70"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
-        "values": [
-          "false"
-        ]
-      }
-    ],
-    "routes": [
-      {
-        "path": "dairy-eggs"
-      },
-      {
-        "path": "dairy-eggs/eggs"
-      }
-    ]
-  },
-  {
-    "sku": "atlantic-salmon-fillet",
-    "source": {
-      "locale": "en-US"
-    },
-    "name": "Atlantic Salmon Fillet",
-    "slug": "atlantic-salmon-fillet",
-    "status": "ENABLED",
-    "description": "<p>Fresh Atlantic salmon fillet, rich in omega-3 fatty acids. Bake, grill, or pan-sear for an easy weeknight dinner.</p>",
-    "shortDescription": "Fresh skin-on Atlantic salmon fillet, sold by the pound.",
-    "visibleIn": [
-      "CATALOG",
-      "SEARCH"
-    ],
-    "metaTags": {
-      "title": "Buy Atlantic Salmon Fillet | Albertsons",
-      "description": "Fresh skin-on Atlantic salmon fillet, sold by the pound.",
-      "keywords": [
-        "salmon",
-        "fish",
-        "seafood",
-        "pescatarian",
-        "deal of the week",
-        "deal",
-        "albertsons"
-      ]
-    },
-    "attributes": [
-      {
-        "code": "brand",
-        "values": [
-          "Open Nature"
-        ]
-      },
-      {
-        "code": "product_family",
-        "values": [
-          "Meat & Seafood"
-        ]
-      },
-      {
-        "code": "product_type",
-        "values": [
-          "Seafood"
+          "Christmas Candy"
         ]
       },
       {
         "code": "badge",
         "values": [
-          "Deal of the Week"
+          "Bestseller"
         ]
       },
       {
         "code": "size",
         "values": [
-          "per lb"
+          "1.76 oz"
         ]
       },
       {
         "code": "dietary",
         "values": [
+          "No Artificial Colors",
+          "No Artificial Preservatives",
+          "Artificial Sweetener Free",
           "Gluten Free",
-          "Pescatarian"
+          "Peanut Free",
+          "Tree Nut Free",
+          "Vegetarian"
         ]
       },
       {
-        "code": "ingredients",
+        "code": "snap_eligible",
         "values": [
-          "Atlantic salmon"
+          "false"
         ]
       },
       {
-        "code": "storage_instructions",
+        "code": "albertsons_item_id",
         "values": [
-          "Keep refrigerated; cook within 2 days."
+          "960258398"
         ]
       },
       {
-        "code": "country_of_origin",
-        "values": [
-          "Chile"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "208"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
+        "code": "seasonal_flavors",
         "values": [
           "true"
         ]
-      },
-      {
-        "code": "deal_description",
-        "values": [
-          "Save $3.00/lb"
-        ]
       }
     ],
     "routes": [
       {
-        "path": "meat-seafood"
+        "path": "cookies-snacks-candy"
       },
       {
-        "path": "meat-seafood/seafood"
+        "path": "cookies-snacks-candy/candy-seasonal"
       },
       {
-        "path": "deals"
+        "path": "cookies-snacks-candy/candy-seasonal/christmas-candy"
       },
       {
-        "path": "deals/deals-of-the-week"
+        "path": "seasonal-flavors"
       }
     ]
   },
   {
-    "sku": "wild-caught-shrimp",
+    "sku": "119031885",
     "source": {
       "locale": "en-US"
     },
-    "name": "Wild Caught Shrimp",
-    "slug": "wild-caught-shrimp",
+    "name": "Celestial Seasonings Herbal Tea Bags Caffeine Free Peppermint 20 Count - 1.6 Oz",
+    "slug": "celestial-seasonings-herbal-tea-bags-caffeine-free-peppermint-20-ct-1-6-oz",
     "status": "ENABLED",
-    "description": "<p>Wild caught raw shrimp, peeled and deveined with tail on. Cooks in minutes for stir-fries, pasta, and tacos.</p>",
-    "shortDescription": "Peeled and deveined raw shrimp, 16-20 count.",
+    "description": "<p>Caffeine-free herbal tea made from Oregon and Washington-grown peppermint, which is the only ingredient. 20 tea bags, gluten free and Non-GMO Project verified.</p>",
+    "shortDescription": "Caffeine-free peppermint herbal tea, 20 tea bags. Peppermint is the only ingredient.",
     "visibleIn": [
       "CATALOG",
       "SEARCH"
     ],
+    "images": [
+      {
+        "url": "https://images.albertsons-media.com/is/image/ABS/119031885?$grid-product-card-desktop$&defaultImage=Not_Available",
+        "label": "Celestial Seasonings Herbal Tea Bags Caffeine Free Peppermint 20 Count - 1.6 Oz",
+        "roles": [
+          "THUMBNAIL",
+          "BASE",
+          "SMALL"
+        ]
+      }
+    ],
     "metaTags": {
-      "title": "Buy Wild Caught Shrimp | Albertsons",
-      "description": "Peeled and deveined raw shrimp, 16-20 count.",
+      "title": "Buy Celestial Seasonings Herbal Tea Bags Caffeine Free Peppermint 20 Count - 1.6 Oz | Albertsons",
+      "description": "Caffeine-free peppermint herbal tea, 20 tea bags. Peppermint is the only ingredient.",
       "keywords": [
-        "shrimp",
-        "seafood",
-        "pescatarian",
+        "tea",
+        "peppermint",
+        "herbal",
+        "caffeine free",
+        "celestial seasonings",
+        "seasonal flavors",
         "albertsons"
       ]
     },
@@ -781,616 +1506,7 @@
       {
         "code": "brand",
         "values": [
-          "Open Nature"
-        ]
-      },
-      {
-        "code": "product_family",
-        "values": [
-          "Meat & Seafood"
-        ]
-      },
-      {
-        "code": "product_type",
-        "values": [
-          "Seafood"
-        ]
-      },
-      {
-        "code": "size",
-        "values": [
-          "1 lb"
-        ]
-      },
-      {
-        "code": "dietary",
-        "values": [
-          "Gluten Free",
-          "Pescatarian"
-        ]
-      },
-      {
-        "code": "ingredients",
-        "values": [
-          "Shrimp"
-        ]
-      },
-      {
-        "code": "storage_instructions",
-        "values": [
-          "Keep frozen; thaw in refrigerator before cooking."
-        ]
-      },
-      {
-        "code": "country_of_origin",
-        "values": [
-          "Vietnam"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "84"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
-        "values": [
-          "false"
-        ]
-      }
-    ],
-    "routes": [
-      {
-        "path": "meat-seafood"
-      },
-      {
-        "path": "meat-seafood/seafood"
-      }
-    ]
-  },
-  {
-    "sku": "boneless-skinless-chicken-breast",
-    "source": {
-      "locale": "en-US"
-    },
-    "name": "Boneless Skinless Chicken Breast",
-    "slug": "boneless-skinless-chicken-breast",
-    "status": "ENABLED",
-    "description": "<p>Lean boneless, skinless chicken breasts with no added hormones. A weeknight dinner staple.</p>",
-    "shortDescription": "Fresh boneless, skinless chicken breasts.",
-    "visibleIn": [
-      "CATALOG",
-      "SEARCH"
-    ],
-    "metaTags": {
-      "title": "Buy Boneless Skinless Chicken Breast | Albertsons",
-      "description": "Fresh boneless, skinless chicken breasts.",
-      "keywords": [
-        "chicken",
-        "breast",
-        "poultry",
-        "albertsons"
-      ]
-    },
-    "attributes": [
-      {
-        "code": "brand",
-        "values": [
-          "Signature Farms"
-        ]
-      },
-      {
-        "code": "product_family",
-        "values": [
-          "Meat & Seafood"
-        ]
-      },
-      {
-        "code": "product_type",
-        "values": [
-          "Poultry"
-        ]
-      },
-      {
-        "code": "size",
-        "values": [
-          "per lb"
-        ]
-      },
-      {
-        "code": "dietary",
-        "values": [
-          "Gluten Free"
-        ]
-      },
-      {
-        "code": "ingredients",
-        "values": [
-          "Chicken breast"
-        ]
-      },
-      {
-        "code": "storage_instructions",
-        "values": [
-          "Keep refrigerated; cook within 2 days."
-        ]
-      },
-      {
-        "code": "country_of_origin",
-        "values": [
-          "USA"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "120"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
-        "values": [
-          "false"
-        ]
-      }
-    ],
-    "routes": [
-      {
-        "path": "meat-seafood"
-      },
-      {
-        "path": "meat-seafood/poultry"
-      }
-    ]
-  },
-  {
-    "sku": "artisan-sourdough-loaf",
-    "source": {
-      "locale": "en-US"
-    },
-    "name": "Artisan Sourdough Loaf",
-    "slug": "artisan-sourdough-loaf",
-    "status": "ENABLED",
-    "description": "<p>Baked fresh daily with a crackling crust and a tender, tangy crumb. Perfect for sandwiches and toast.</p>",
-    "shortDescription": "Crusty, tangy sourdough baked fresh in store.",
-    "visibleIn": [
-      "CATALOG",
-      "SEARCH"
-    ],
-    "metaTags": {
-      "title": "Buy Artisan Sourdough Loaf | Albertsons",
-      "description": "Crusty, tangy sourdough baked fresh in store.",
-      "keywords": [
-        "bread",
-        "sourdough",
-        "bakery",
-        "deal of the week",
-        "deal",
-        "albertsons"
-      ]
-    },
-    "attributes": [
-      {
-        "code": "brand",
-        "values": [
-          "Signature Select"
-        ]
-      },
-      {
-        "code": "product_family",
-        "values": [
-          "Bakery"
-        ]
-      },
-      {
-        "code": "product_type",
-        "values": [
-          "Bread"
-        ]
-      },
-      {
-        "code": "badge",
-        "values": [
-          "Deal of the Week"
-        ]
-      },
-      {
-        "code": "size",
-        "values": [
-          "16 oz"
-        ]
-      },
-      {
-        "code": "dietary",
-        "values": [
-          "Vegan"
-        ]
-      },
-      {
-        "code": "ingredients",
-        "values": [
-          "Unbleached flour, water, sourdough culture, salt"
-        ]
-      },
-      {
-        "code": "storage_instructions",
-        "values": [
-          "Store at room temperature; freeze to extend freshness."
-        ]
-      },
-      {
-        "code": "country_of_origin",
-        "values": [
-          "USA"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "110"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
-        "values": [
-          "true"
-        ]
-      },
-      {
-        "code": "deal_description",
-        "values": [
-          "Save $1.49"
-        ]
-      }
-    ],
-    "routes": [
-      {
-        "path": "bakery"
-      },
-      {
-        "path": "deals"
-      },
-      {
-        "path": "deals/deals-of-the-week"
-      }
-    ]
-  },
-  {
-    "sku": "spaghetti-pasta",
-    "source": {
-      "locale": "en-US"
-    },
-    "name": "Spaghetti Pasta",
-    "slug": "spaghetti-pasta",
-    "status": "ENABLED",
-    "description": "<p>Classic durum wheat spaghetti with a firm bite. Pairs with any sauce.</p>",
-    "shortDescription": "Classic enriched spaghetti.",
-    "visibleIn": [
-      "CATALOG",
-      "SEARCH"
-    ],
-    "metaTags": {
-      "title": "Buy Spaghetti Pasta | Albertsons",
-      "description": "Classic enriched spaghetti.",
-      "keywords": [
-        "pasta",
-        "spaghetti",
-        "pantry",
-        "albertsons"
-      ]
-    },
-    "attributes": [
-      {
-        "code": "brand",
-        "values": [
-          "Signature Select"
-        ]
-      },
-      {
-        "code": "product_family",
-        "values": [
-          "Pantry"
-        ]
-      },
-      {
-        "code": "product_type",
-        "values": [
-          "Pasta & Grains"
-        ]
-      },
-      {
-        "code": "size",
-        "values": [
-          "16 oz"
-        ]
-      },
-      {
-        "code": "dietary",
-        "values": [
-          "Vegan"
-        ]
-      },
-      {
-        "code": "ingredients",
-        "values": [
-          "Semolina (wheat), niacin, ferrous sulfate, thiamin mononitrate, riboflavin, folic acid"
-        ]
-      },
-      {
-        "code": "storage_instructions",
-        "values": [
-          "Store in a cool, dry place."
-        ]
-      },
-      {
-        "code": "country_of_origin",
-        "values": [
-          "USA"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "200"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
-        "values": [
-          "false"
-        ]
-      }
-    ],
-    "routes": [
-      {
-        "path": "pantry"
-      },
-      {
-        "path": "pantry/pasta-grains"
-      }
-    ]
-  },
-  {
-    "sku": "extra-virgin-olive-oil",
-    "source": {
-      "locale": "en-US"
-    },
-    "name": "Extra Virgin Olive Oil",
-    "slug": "extra-virgin-olive-oil",
-    "status": "ENABLED",
-    "description": "<p>A fruity, cold-pressed extra virgin olive oil for dressings, dipping, and finishing.</p>",
-    "shortDescription": "Cold-pressed extra virgin olive oil.",
-    "visibleIn": [
-      "CATALOG",
-      "SEARCH"
-    ],
-    "metaTags": {
-      "title": "Buy Extra Virgin Olive Oil | Albertsons",
-      "description": "Cold-pressed extra virgin olive oil.",
-      "keywords": [
-        "olive oil",
-        "oil",
-        "pantry",
-        "deal of the week",
-        "deal",
-        "albertsons"
-      ]
-    },
-    "attributes": [
-      {
-        "code": "brand",
-        "values": [
-          "Signature Select"
-        ]
-      },
-      {
-        "code": "product_family",
-        "values": [
-          "Pantry"
-        ]
-      },
-      {
-        "code": "product_type",
-        "values": [
-          "Oils & Vinegars"
-        ]
-      },
-      {
-        "code": "badge",
-        "values": [
-          "Deal of the Week"
-        ]
-      },
-      {
-        "code": "size",
-        "values": [
-          "25.3 fl oz"
-        ]
-      },
-      {
-        "code": "dietary",
-        "values": [
-          "Vegan",
-          "Gluten Free"
-        ]
-      },
-      {
-        "code": "ingredients",
-        "values": [
-          "100% extra virgin olive oil"
-        ]
-      },
-      {
-        "code": "storage_instructions",
-        "values": [
-          "Store in a cool, dark place."
-        ]
-      },
-      {
-        "code": "country_of_origin",
-        "values": [
-          "Italy"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "120"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
-        "values": [
-          "true"
-        ]
-      },
-      {
-        "code": "deal_description",
-        "values": [
-          "Save $2.50"
-        ]
-      }
-    ],
-    "routes": [
-      {
-        "path": "pantry"
-      },
-      {
-        "path": "deals"
-      },
-      {
-        "path": "deals/deals-of-the-week"
-      }
-    ]
-  },
-  {
-    "sku": "long-grain-brown-rice",
-    "source": {
-      "locale": "en-US"
-    },
-    "name": "Long Grain Brown Rice",
-    "slug": "long-grain-brown-rice",
-    "status": "ENABLED",
-    "description": "<p>Nutty, chewy whole grain brown rice. A fiber-rich base for bowls and sides.</p>",
-    "shortDescription": "Whole grain brown rice.",
-    "visibleIn": [
-      "CATALOG",
-      "SEARCH"
-    ],
-    "metaTags": {
-      "title": "Buy Long Grain Brown Rice | Albertsons",
-      "description": "Whole grain brown rice.",
-      "keywords": [
-        "rice",
-        "brown rice",
-        "grain",
-        "albertsons"
-      ]
-    },
-    "attributes": [
-      {
-        "code": "brand",
-        "values": [
-          "Signature Select"
-        ]
-      },
-      {
-        "code": "product_family",
-        "values": [
-          "Pantry"
-        ]
-      },
-      {
-        "code": "product_type",
-        "values": [
-          "Pasta & Grains"
-        ]
-      },
-      {
-        "code": "size",
-        "values": [
-          "32 oz"
-        ]
-      },
-      {
-        "code": "dietary",
-        "values": [
-          "Vegan",
-          "Gluten Free"
-        ]
-      },
-      {
-        "code": "ingredients",
-        "values": [
-          "Whole grain brown rice"
-        ]
-      },
-      {
-        "code": "storage_instructions",
-        "values": [
-          "Store in a cool, dry place."
-        ]
-      },
-      {
-        "code": "country_of_origin",
-        "values": [
-          "USA"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "170"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
-        "values": [
-          "false"
-        ]
-      }
-    ],
-    "routes": [
-      {
-        "path": "pantry"
-      },
-      {
-        "path": "pantry/pasta-grains"
-      }
-    ]
-  },
-  {
-    "sku": "sparkling-water-lime-12pk",
-    "source": {
-      "locale": "en-US"
-    },
-    "name": "Sparkling Water, Lime",
-    "slug": "sparkling-water-lime-12pk",
-    "status": "ENABLED",
-    "description": "<p>Crisp, refreshing sparkling water with natural lime flavor. Zero calories, zero sweeteners.</p>",
-    "shortDescription": "Zero-calorie lime sparkling water, 12 pack.",
-    "visibleIn": [
-      "CATALOG",
-      "SEARCH"
-    ],
-    "metaTags": {
-      "title": "Buy Sparkling Water, Lime | Albertsons",
-      "description": "Zero-calorie lime sparkling water, 12 pack.",
-      "keywords": [
-        "sparkling water",
-        "lime",
-        "beverage",
-        "deal of the week",
-        "deal",
-        "albertsons"
-      ]
-    },
-    "attributes": [
-      {
-        "code": "brand",
-        "values": [
-          "Signature Select"
+          "Celestial Seasonings"
         ]
       },
       {
@@ -1402,62 +1518,56 @@
       {
         "code": "product_type",
         "values": [
-          "Sparkling Water"
+          "Tea Bags"
         ]
       },
       {
         "code": "badge",
         "values": [
-          "Deal of the Week"
+          "Seasonal"
         ]
       },
       {
         "code": "size",
         "values": [
-          "12 x 12 fl oz"
+          "20 ct (1.6 oz)"
         ]
       },
       {
         "code": "dietary",
         "values": [
+          "No Artificial Colors",
+          "No Artificial Preservatives",
+          "Artificial Sweetener Free",
+          "Keto Friendly",
+          "Gluten Free",
           "Vegan",
-          "Gluten Free"
+          "Paleo Friendly",
+          "Vegetarian"
         ]
       },
       {
         "code": "ingredients",
         "values": [
-          "Carbonated water, natural flavor"
+          "Peppermint"
         ]
       },
       {
-        "code": "storage_instructions",
-        "values": [
-          "Store in a cool place."
-        ]
-      },
-      {
-        "code": "country_of_origin",
-        "values": [
-          "USA"
-        ]
-      },
-      {
-        "code": "calories_per_serving",
-        "values": [
-          "0"
-        ]
-      },
-      {
-        "code": "deal_of_the_week",
+        "code": "snap_eligible",
         "values": [
           "true"
         ]
       },
       {
-        "code": "deal_description",
+        "code": "albertsons_item_id",
         "values": [
-          "Save $1.50"
+          "119031885"
+        ]
+      },
+      {
+        "code": "seasonal_flavors",
+        "values": [
+          "true"
         ]
       }
     ],
@@ -1466,10 +1576,13 @@
         "path": "beverages"
       },
       {
-        "path": "deals"
+        "path": "beverages/tea"
       },
       {
-        "path": "deals/deals-of-the-week"
+        "path": "beverages/tea/tea-bags"
+      },
+      {
+        "path": "seasonal-flavors"
       }
     ]
   }

@@ -264,11 +264,11 @@
     "searchTypes": []
   },
   {
-    "code": "deal_of_the_week",
+    "code": "seasonal_flavors",
     "source": {
       "locale": "en-US"
     },
-    "label": "Deal of the Week",
+    "label": "Seasonal Flavors",
     "dataType": "BOOLEAN",
     "visibleIn": [
       "PRODUCT_DETAIL",
@@ -276,24 +276,6 @@
       "SEARCH_RESULTS"
     ],
     "filterable": true,
-    "sortable": false,
-    "searchable": false,
-    "searchWeight": 1,
-    "searchTypes": []
-  },
-  {
-    "code": "deal_description",
-    "source": {
-      "locale": "en-US"
-    },
-    "label": "Deal",
-    "dataType": "TEXT",
-    "visibleIn": [
-      "PRODUCT_DETAIL",
-      "PRODUCT_LISTING",
-      "SEARCH_RESULTS"
-    ],
-    "filterable": false,
     "sortable": false,
     "searchable": false,
     "searchWeight": 1,
@@ -317,5 +299,39 @@
     "searchable": false,
     "searchWeight": 1,
     "searchTypes": []
+  },
+  {
+    "source": {
+      "locale": "en-US"
+    },
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS"
+    ],
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": [],
+    "code": "snap_eligible",
+    "label": "SNAP Eligible",
+    "dataType": "BOOLEAN",
+    "filterable": true
+  },
+  {
+    "source": {
+      "locale": "en-US"
+    },
+    "visibleIn": [
+      "PRODUCT_DETAIL"
+    ],
+    "sortable": false,
+    "searchable": true,
+    "searchWeight": 1,
+    "searchTypes": [],
+    "code": "albertsons_item_id",
+    "label": "Albertsons Item ID",
+    "dataType": "TEXT",
+    "filterable": false
   }
 ]

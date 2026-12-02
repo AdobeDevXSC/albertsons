@@ -1,6 +1,6 @@
 # ACO catalog ingestion
 
-Loads sample Albertsons grocery product data from `data/` into Adobe Commerce Optimizer (ACO) using the
+Loads Albertsons product data from `data/` (the 14 products in the albertsons.com home page "Seasonal flavors" carousel) into Adobe Commerce Optimizer (ACO) using the
 [Commerce Optimizer SDK](https://github.com/adobe-commerce/aco-ts-sdk). Based on
 [aco-sample-catalog-data-ingestion](https://github.com/adobe-commerce/aco-sample-catalog-data-ingestion).
 
@@ -11,23 +11,21 @@ This folder is excluded from the EDS site via `.hlxignore`.
 | File | Contents |
 |---|---|
 | `data/metadata.json` | Product attribute definitions (must exist before products reference them) |
-| `data/categories.json` | Category tree: `produce`, `dairy-eggs`, `meat-seafood`, `bakery`, `pantry`, `beverages`, `deals/deals-of-the-week` |
-| `data/products.json` | Products (sample data; prices and descriptions are illustrative, and no images are set) |
+| `data/categories.json` | Category tree from the product page breadcrumbs (`dairy-eggs-cheese`, `bread-bakery`, `cookies-snacks-candy`, `beverages`), plus `seasonal-flavors` |
+| `data/products.json` | 14 seasonal products. SKU is the Albertsons item id; images point at `images.albertsons-media.com`; descriptions are condensed from the product pages. Ingredients and nutrition are only set where the page showed them |
 | `data/pricebooks.json` | Price books (`main`, USD) |
-| `data/prices.json` | Prices per SKU per price book; sale prices are `discounts` (`price` is the final sale price, not an amount off) |
+| `data/prices.json` | Prices per SKU per price book, as shown on the carousel (store-specific, captured for one ZIP). Items shown with a struck-through price carry a `sale` discount (`price` is the final sale price, not an amount off) |
 
-### Deals of the week
+### Seasonal flavors
 
-Products on the weekly deal are flagged with:
+Products in the albertsons.com "Seasonal flavors" carousel are flagged with:
 
-- `deal_of_the_week` (BOOLEAN, filterable) set to `true` (all other products carry `false`)
-- `deal_description`, the deal text, e.g. "Save $1.50"
-- `badge` set to "Deal of the Week"
-- the `deals/deals-of-the-week` route
-- a `deal_of_the_week` discount on the `main` price book
+- `seasonal_flavors` (BOOLEAN, filterable) set to `true`
+- the `seasonal-flavors` route (category)
 
-To rotate the deal, change those four things on the affected products and re-run `npm run ingest`
-(ingestion upserts by SKU). Filter on `deal_of_the_week = true` in ACO to list the current deals.
+Filter on `seasonal_flavors = true` in ACO to list them. To rotate the collection, set the attribute and
+route on the affected products (`false` / no route to remove one) and re-run `npm run ingest`
+(ingestion upserts by SKU).
 
 ## Credentials
 

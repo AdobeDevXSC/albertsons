@@ -1,113 +1,101 @@
 [
   {
-    "sku": "honeycrisp-apples",
+    "sku": "970671532",
     "priceBookId": "main",
-    "regular": 2.99,
-    "discounts": [
-      {
-        "code": "deal_of_the_week",
-        "price": 1.99
-      }
-    ]
+    "regular": 6.99
   },
   {
-    "sku": "organic-bananas",
+    "sku": "971102733",
     "priceBookId": "main",
-    "regular": 0.79
+    "regular": 15.99
   },
   {
-    "sku": "organic-baby-spinach",
+    "sku": "970479721",
     "priceBookId": "main",
-    "regular": 3.99,
-    "discounts": [
-      {
-        "code": "deal_of_the_week",
-        "price": 2.49
-      }
-    ]
+    "regular": 11.99
   },
   {
-    "sku": "roma-tomatoes",
-    "priceBookId": "main",
-    "regular": 1.69
-  },
-  {
-    "sku": "whole-milk-gallon",
-    "priceBookId": "main",
-    "regular": 4.29,
-    "discounts": [
-      {
-        "code": "deal_of_the_week",
-        "price": 3.49
-      }
-    ]
-  },
-  {
-    "sku": "large-grade-a-eggs-dozen",
-    "priceBookId": "main",
-    "regular": 3.49
-  },
-  {
-    "sku": "atlantic-salmon-fillet",
-    "priceBookId": "main",
-    "regular": 11.99,
-    "discounts": [
-      {
-        "code": "deal_of_the_week",
-        "price": 8.99
-      }
-    ]
-  },
-  {
-    "sku": "wild-caught-shrimp",
-    "priceBookId": "main",
-    "regular": 9.99
-  },
-  {
-    "sku": "boneless-skinless-chicken-breast",
-    "priceBookId": "main",
-    "regular": 4.99
-  },
-  {
-    "sku": "artisan-sourdough-loaf",
-    "priceBookId": "main",
-    "regular": 4.49,
-    "discounts": [
-      {
-        "code": "deal_of_the_week",
-        "price": 3.0
-      }
-    ]
-  },
-  {
-    "sku": "spaghetti-pasta",
-    "priceBookId": "main",
-    "regular": 1.79
-  },
-  {
-    "sku": "extra-virgin-olive-oil",
-    "priceBookId": "main",
-    "regular": 9.99,
-    "discounts": [
-      {
-        "code": "deal_of_the_week",
-        "price": 7.49
-      }
-    ]
-  },
-  {
-    "sku": "long-grain-brown-rice",
-    "priceBookId": "main",
-    "regular": 3.29
-  },
-  {
-    "sku": "sparkling-water-lime-12pk",
+    "sku": "136100019",
     "priceBookId": "main",
     "regular": 5.49,
     "discounts": [
       {
-        "code": "deal_of_the_week",
-        "price": 3.99
+        "code": "sale",
+        "price": 4.99
+      }
+    ]
+  },
+  {
+    "sku": "970950968",
+    "priceBookId": "main",
+    "regular": 3.99
+  },
+  {
+    "sku": "960539334",
+    "priceBookId": "main",
+    "regular": 19.99
+  },
+  {
+    "sku": "136450044",
+    "priceBookId": "main",
+    "regular": 4.99
+  },
+  {
+    "sku": "971076024",
+    "priceBookId": "main",
+    "regular": 5.99
+  },
+  {
+    "sku": "960145093",
+    "priceBookId": "main",
+    "regular": 4.99
+  },
+  {
+    "sku": "970008426",
+    "priceBookId": "main",
+    "regular": 4.99,
+    "discounts": [
+      {
+        "code": "sale",
+        "price": 4.49
+      }
+    ]
+  },
+  {
+    "sku": "960161754",
+    "priceBookId": "main",
+    "regular": 1.49,
+    "discounts": [
+      {
+        "code": "sale",
+        "price": 1.25
+      }
+    ]
+  },
+  {
+    "sku": "971044943",
+    "priceBookId": "main",
+    "regular": 6.99,
+    "discounts": [
+      {
+        "code": "sale",
+        "price": 5.99
+      }
+    ]
+  },
+  {
+    "sku": "960258398",
+    "priceBookId": "main",
+    "regular": 2.49
+  },
+  {
+    "sku": "119031885",
+    "priceBookId": "main",
+    "regular": 4.49,
+    "discounts": [
+      {
+        "code": "sale",
+        "price": 3.0
       }
     ]
   }
