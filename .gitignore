@@ -21,3 +21,6 @@ tasks/todo.md
 # migration scratch artifacts (large: cleaned HTML, screenshots, downloaded images)
 migration-work/
 tools/importer/*.bundle.js
+
+# drop-in source maps
+scripts/__dropins__/**/*.map

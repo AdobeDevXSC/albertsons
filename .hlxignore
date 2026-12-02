@@ -6,3 +6,8 @@ package.json
 package-lock.json
 test/*
 workers/*
+postinstall.js
+build.mjs
+*.map
+*.d.ts
+tools/pdp-metadata/*
